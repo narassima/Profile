@@ -142,9 +142,9 @@ const portfolioData = {
                         "title": "Beyond the Greenium: A Behavioural Approach to Green Bond Investment Intentions in an Emerging Market",
                         "authors": "Elangovan, A., Babu, M., Narassima, M. S., & McDermott, O.",
                         "year": "2026",
-                        "journal": "Business Strategy and the Environment",
+                        "journal": "Business Strategy and the Environment, e71929",
                         "metrics": "Scopus Q1; ABDC – A",
-                        "url": ""
+                        "url": "https://doi.org/10.1002/bse.71929"
                 },
                 {
                         "title": "Positioning, Targeting and Channel Strategy for Organic Food Purchase Intention: Evidence from India",
