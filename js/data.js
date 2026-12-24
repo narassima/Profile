@@ -150,7 +150,7 @@ const portfolioData = {
                         "title": "Positioning, Targeting and Channel Strategy for Organic Food Purchase Intention: Evidence from India",
                         "authors": "Soundararajan, R., Babu, M., Rajendran, B., Elangovan, A., & Narassima, M. S.",
                         "year": "2026",
-                        "journal": "Strategic Business Research, 100328",
+                        "journal": "Strategic Business Research, 2(1), 100328",
                         "metrics": "",
                         "url": "https://doi.org/10.1016/j.sbr.2026.100328"
                 },
@@ -192,7 +192,7 @@ const portfolioData = {
                         "year": "2026",
                         "journal": "Journal of International Finance and Economics, 26(3), 77-86",
                         "metrics": "ABDC – C",
-                        "url": ""
+                        "url": "https://doi.org/10.18374/jife-26-3.6"
                 },
                 {
                         "title": "Modelling Non-Linear Market Dynamics: Technical Analysis and Deep Learning Price Forecasting for Indian Energy PSUs",
@@ -200,7 +200,7 @@ const portfolioData = {
                         "year": "2026",
                         "journal": "Journal of Academy of Business and Economics, 26(3), 66-76",
                         "metrics": "ABDC – C",
-                        "url": ""
+                        "url": "https://doi.org/10.18374/jabe-26-3.5"
                 },
                 {
                         "title": "A Segmented Machine Learning Approach to Predicting and Mitigating Churn in the Gig Economy",
@@ -262,7 +262,7 @@ const portfolioData = {
                         "title": "A lean smart framework for predictive agility in manufacturing using action research",
                         "authors": "Diaz, A., Huallpamayta, S., Tarazona, I., Narassima, M. S., & Thenarasu, M.",
                         "year": "2026",
-                        "journal": "Scientific Reports",
+                        "journal": "Scientific Reports, 16, 30598",
                         "metrics": "Scopus – Q1",
                         "url": "https://doi.org/10.1038/s41598-026-59190-7"
                 },
@@ -325,8 +325,8 @@ const portfolioData = {
                 {
                         "title": "Electronic validation systems as an aid to quality and regulatory compliance in the medical device and pharmaceutical industries",
                         "authors": "McDermott, O., Conroy, N., Toner, A. P., S\u00e1, J. C., Thenarasu, M., & Narassima, M. S.",
-                        "year": "2025",
-                        "journal": "The TQM Journal, 1-16",
+                        "year": "2026",
+                        "journal": "The TQM Journal, 38(10), 2193-2208",
                         "metrics": "ABDC \u2013 B",
                         "url": "https://doi.org/10.1108/tqm-01-2025-0012"
                 },
@@ -334,7 +334,7 @@ const portfolioData = {
                         "title": "Coupling Responsible Consumption and Sustainable Production Using Consumers\u2019 Green Purchase Behaviour",
                         "authors": "M.S. Narassima, Thenarasu Mohanavelu, Olivia McDermott, G. Harssheny, S.V. Shruthi, T. Suraj.",
                         "year": "2025",
-                        "journal": "Cleaner and Responsible Consumption",
+                        "journal": "Cleaner and Responsible Consumption, 17, 100291",
                         "metrics": "Scopus Q1",
                         "url": "https://doi.org/10.1016/j.clrc.2025.100291"
                 },
@@ -342,7 +342,7 @@ const portfolioData = {
                         "title": "Inventory Policy in Closed-Loop Supply Chain: A Simulated Case Study Analysis",
                         "authors": "Vandana Pai, Jacob Rousseau, M. Thenarasu, M.S. Narassima, Vidyadhar V. Gedam.",
                         "year": "2025",
-                        "journal": "International Journal of Management Science and Engineering Management",
+                        "journal": "International Journal of Management Science and Engineering Management, 20(4), 573-587",
                         "metrics": "Scopus Q1",
                         "url": "https://doi.org/10.1080/17509653.2025.2503783"
                 },
@@ -358,7 +358,7 @@ const portfolioData = {
                         "title": "Data-Driven Warehouse Design: A Decision Tree Approach with Integrated Mobile Application",
                         "authors": "Sumesh A., Raghuram P., Venkata Sampath Kumar, Narassima M.S., Thenarasu M., Olivia McDermott, Venkata Roshan.",
                         "year": "2025",
-                        "journal": "International Journal of Management Science and Engineering Management",
+                        "journal": "International Journal of Management Science and Engineering Management, 20(4), 620-639",
                         "metrics": "Scopus Q1",
                         "url": "https://doi.org/10.1080/17509653.2025.2523262"
                 },
@@ -382,7 +382,7 @@ const portfolioData = {
                         "title": "Reliability Prediction and Process Parameter Optimization of Welded Joints: Artificial Neural Network and Fuzzy Logic",
                         "authors": "Gokulachandran, J., Thenarasu, M., Pothkanoori, B., Narassima, M. S., & Tirkolaee, E. B.",
                         "year": "2025",
-                        "journal": "Facta Universitatis, Series: Mechanical Engineering",
+                        "journal": "Facta Universitatis, Series: Mechanical Engineering, 23(4), 945-969",
                         "metrics": "Scopus Q1; 97%",
                         "url": "https://doi.org/10.22190/fume240903003j"
                 },
