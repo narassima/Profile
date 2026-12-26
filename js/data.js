@@ -1188,6 +1188,11 @@ const portfolioData = {
                 "area": "ops"
         },
         {
+                "text": "Thanks to the rigorous training, practical insights, and exact alignment with the job description during your workshop, 16 students have successfully secured offers [...] for their SAP and ERP roles. [...] Your willingness to clear doubts, provide personalized guidance, and support each candidate gave them the exact confidence and technical clarity required to excel in the [...] interviews.",
+                "author": "Thank-you mail, Placement Committee, PGPM 2026-27",
+                "area": "thanks"
+        },
+        {
                 "text": "The depth of knowledge of the professor and the clarity while teaching made the concepts and process easy to understand. Additionally, the hands-on practice helped me to understand more clearly how to build an application and to use it to enhance my portfolio.",
                 "author": "Application Building using AI, PGDM 2025-27",
                 "area": "ai"
@@ -1196,6 +1201,11 @@ const portfolioData = {
                 "text": "Sir made us understand the topics in depth and would repeat multiple times whenever asked without feeling annoyed. That’s what I liked the most. It felt welcoming to ask him doubts.",
                 "author": "Production and Operations Management, PGDM 2025-27",
                 "area": "ops"
+        },
+        {
+                "text": "Your teaching and guidance have contributed to making this experience far more meaningful than I could have anticipated when I first walked into the program. [...] I am truly grateful for the time, effort, and commitment you invested in teaching us and preparing us for what lies ahead. [...] Thank you for your mentorship, patience, and dedication to our learning.",
+                "author": "Thank-you mail, PGDM 2024-26",
+                "area": "thanks"
         },
         {
                 "text": "The way of teaching, explanation of concepts, provoking thought process among students - these all were fantastically done. The teaching method was quite engaging and interactive. Looking forward to be taught by Sir in upcoming terms as well.",
@@ -1211,6 +1221,11 @@ const portfolioData = {
                 "text": "Sir was the absolute best in teaching the subject and always helpful. He taught the processes with simplicity and extended a helping hand whenever we had any problems.",
                 "author": "Business Process Simulation, PGPM 2025-26",
                 "area": "sim"
+        },
+        {
+                "text": "It was great learning from you, sir. You always made us feel like your friend and always helped us out with even our slightest queries and problems. Be it learning in class from you or be it sharing the cricket ground with you for the common passion for the game - we have come a long way, sir.",
+                "author": "Thank-you mail, PGDM 2022-24",
+                "area": "thanks"
         },
         {
                 "text": "Being someone from a mechanical engineering background, I happened to find this course very relatable. Narassima sir was able to remind me as to why I chose mechanical engineering and the beauty of it. The aspect of the course that I found most insightful is that it constantly finds ways to improve efficiency and boosts the problem solving mindset. This is a very important skill to have irrespective of which domain one wishes to pursue and sir did a splendid job in cultivating it.",
@@ -1231,6 +1246,11 @@ const portfolioData = {
                 "text": "I absolutely loved the enthusiasm and the energy with which Dr. Narassima taught us in the class. His concept clarity and ability to convey his thoughts is exemplary. I am looking forward to learn many more courses from him in future.",
                 "author": "Quants in Excel, PGDM 2023-25",
                 "area": "excel"
+        },
+        {
+                "text": "We’re truly grateful for your invaluable support and guidance as our [Empirical Study] guide. Your encouragement, insights, and patience played a big role in shaping our project, and we can’t thank you enough for being there every step of the way.",
+                "author": "Thank-you mail, Empirical Study team, PGDM 2023-25",
+                "area": "thanks"
         },
         {
                 "text": "The course was very much needed and it was interesting to work on this course. The teaching quality was really good. All the doubts were immediately solved and the pace was good enough for everyone to understand everything.",
@@ -1256,6 +1276,11 @@ const portfolioData = {
                 "text": "At every stage he guided very well, not [only] related to study but related to placement as well.",
                 "author": "Student Mentoring Programme, PGPM 2024-25",
                 "area": "mentor"
+        },
+        {
+                "text": "I would like to express my sincere gratitude for the way you conducted our recent class. Your teaching was clear and engaging, which helped us understand the concepts better.",
+                "author": "Thank-you mail, PGDM 2023-25",
+                "area": "thanks"
         },
         {
                 "text": "Narassima sir is super supportive even outside the class. He is always ready and available to make someone’s doubt clear. [...]",
@@ -1288,6 +1313,11 @@ const portfolioData = {
                 "area": "excel"
         },
         {
+                "text": "We, as students, have highly enjoyed your classes these past two years.",
+                "author": "Thank-you mail, PGDM 2024-26",
+                "area": "thanks"
+        },
+        {
                 "text": "The way of teaching and the connection built with the students.",
                 "author": "Production and Operations Management, PGDM 2025-27",
                 "area": "ops"
@@ -1316,6 +1346,11 @@ const portfolioData = {
                 "text": "Confined, precise and clear scope of learning, without overloading with loads of information.",
                 "author": "Logistics and Distribution Management, PGDM 2024-26",
                 "area": "ops"
+        },
+        {
+                "text": "Your insights and encouragement have been invaluable, and we truly appreciate the time and effort you have dedicated to helping us. Your willingness to provide frequent guidance has made a significant difference in our learning journey, and we are incredibly grateful for your mentorship.",
+                "author": "Thank-you mail, Empirical Study team, PGDM 2023-25",
+                "area": "thanks"
         },
         {
                 "text": "It was amazing working. I got a lot of insights about data storytelling and AI prompts.",
@@ -1348,6 +1383,11 @@ const portfolioData = {
                 "area": "sim"
         },
         {
+                "text": "Thank you so much for your support, guidance and willingness to share your insights with us. [...] Your suggestions and inputs will be extremely valuable as we refine our analysis and strengthen our approach. [...] We are genuinely grateful for your encouragement and support throughout this journey. It means a lot to our team.",
+                "author": "Thank-you mail, case competition team, PGPM 2026-27",
+                "area": "thanks"
+        },
+        {
                 "text": "Sir teaches with a lot of patience and gives real life examples that makes the subject more understandable. [...]",
                 "author": "Logistics and Distribution Management, PGDM 2023-25",
                 "area": "ops"
@@ -1378,6 +1418,11 @@ const portfolioData = {
                 "area": "excel"
         },
         {
+                "text": "Thank you to Narassima Sir for guiding us throughout our [Empirical Study] journey and continuing to support us beyond it.",
+                "author": "Farewell mail, PGPM 2025-26",
+                "area": "thanks"
+        },
+        {
                 "text": "Course is to the point and articulate.",
                 "author": "Logistics and Distribution Management, PGDM 2025-27",
                 "area": "ops"
@@ -1406,6 +1451,11 @@ const portfolioData = {
                 "text": "Well taught. Proper pacing and course content.",
                 "author": "Unstructured Problem Solving and Management Consulting, PGPM 2024-25",
                 "area": "think"
+        },
+        {
+                "text": "We thank you for your consistent and continuous support in executing and completing this project successfully.",
+                "author": "Thank-you mail, Capstone project team, PGPM Flex, 2024",
+                "area": "thanks"
         },
         {
                 "text": "Sir teaches really, really well.",

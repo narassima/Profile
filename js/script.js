@@ -433,7 +433,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const quoteFilter = document.getElementById('testimonials-filter');
     if (quoteBox && quoteFilter && portfolioData.testimonials) {
         const areas = [['all', 'All'], ['ops', 'Operations & Supply Chain'], ['sim', 'Simulation & Optimisation'], ['ai', 'AI & Analytics'],
-            ['excel', 'Excel, Python & Quants'], ['think', 'Problem Solving'], ['mentor', 'Mentoring']];
+            ['excel', 'Excel, Python & Quants'], ['think', 'Problem Solving'], ['mentor', 'Mentoring'], ['thanks', 'Thank-You Notes']];
         const inArea = id => portfolioData.testimonials.filter(q => id === 'all' || q.area === id);
         const pickArea = (id) => {
             quoteFilter.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.area === id)));
