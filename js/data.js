@@ -989,6 +989,7 @@ const portfolioData = {
     courseOutlines: [
         {
                 "course": "Production and Operations Management",
+                "learn": "pom",
                 "description": "Provides the foundational frameworks to efficiently transform resources into products, optimizing both capacity and process flows.",
                 "topics": [
                         "Demand Forecasting & Market Factors",
@@ -1002,6 +1003,7 @@ const portfolioData = {
         },
         {
                 "course": "Enterprise Resource Planning",
+                "learn": "erp",
                 "description": "Provides hands-on experience and theoretical understanding of running core business processes integrated through SAP systems.",
                 "topics": [
                         "Introduction to SAP ERP Systems",
@@ -1014,6 +1016,7 @@ const portfolioData = {
         },
         {
                 "course": "Logistics & Distribution Management",
+                "learn": "logistics",
                 "description": "Teaches the strategic design and tactical management of distribution networks to maximize customer service and minimize logistics costs.",
                 "topics": [
                         "Supply Chain Network Design",
@@ -1025,6 +1028,7 @@ const portfolioData = {
         },
         {
                 "course": "Operations Simulation",
+                "learn": "simulation",
                 "description": "Equips students with the analytical skills to model, simulate, and optimize complex operations and multi-stage supply chain networks under uncertainty using state-of-the-art tools like AnyLogistix.",
                 "topics": [
                         "Introduction to Modelling & Evolution of Simulation",
@@ -1039,6 +1043,7 @@ const portfolioData = {
         },
         {
                 "course": "Supply Chain & Logistics Management",
+                "learn": "supplychain",
                 "description": "Builds a comprehensive understanding of end-to-end supply chain strategy, resilience, and sustainable logistics operations.",
                 "topics": [
                         "Supply Chain Strategy & Design",
@@ -1050,6 +1055,7 @@ const portfolioData = {
         },
         {
                 "course": "Optimization Techniques & Business Models",
+                "learn": "optimisation",
                 "description": "Empowers future managers to translate qualitative business challenges into rigorous mathematical models for optimal decision-making.",
                 "topics": [
                         "Linear & Integer Programming",
@@ -1061,6 +1067,7 @@ const portfolioData = {
         },
         {
                 "course": "Sustainable Operations & Supply Chain Practices",
+                "learn": "sustain",
                 "description": "Prepares students to design and manage resilient, eco-friendly supply chains that balance profitability with environmental and social impact.",
                 "topics": [
                         "Sustainability Impact Measurement",
@@ -1072,6 +1079,7 @@ const portfolioData = {
         },
         {
                 "course": "Art & Science of Data Storytelling (with AI)",
+                "learn": "story",
                 "description": "Trains students to craft compelling, data-driven narratives using advanced visualization techniques, AI tools, and descriptive statistics.",
                 "topics": [
                         "Data Visualization & Dashboards",
@@ -1084,6 +1092,7 @@ const portfolioData = {
         },
         {
                 "course": "Technology Consulting",
+                "learn": "techcon",
                 "description": "Enables students to guide organizations through digital transformations and make strategic hardware/software choices in disruptive eras.",
                 "topics": [
                         "Digital Transformation Initiation",
@@ -1095,6 +1104,7 @@ const portfolioData = {
         },
         {
                 "course": "Business Process Simulation",
+                "learn": "process-simulation",
                 "description": "Develops proficiency in discrete-event simulation to model, generate process variability, analyze, and improve business process performance and efficiency.",
                 "topics": [
                         "Foundations of Business Process Modelling & Simulation",
@@ -1109,6 +1119,7 @@ const portfolioData = {
         },
         {
                 "course": "Unstructured Problem Solving & Management Consulting",
+                "learn": "ups",
                 "description": "Develops a consultant's toolkit for breaking down ambiguous, unstructured problems using rigorous frameworks and innovative thinking.",
                 "topics": [
                         "Design Thinking Methodologies",
@@ -1120,6 +1131,7 @@ const portfolioData = {
         },
         {
                 "course": "Competitive Problem Solving and Abstract Thinking",
+                "learn": "cps",
                 "description": "Challenges students to apply high-level abstract thinking techniques to solve complex case studies in competitive environments.",
                 "topics": [
                         "Abstract Thinking Techniques",
@@ -1129,6 +1141,7 @@ const portfolioData = {
         },
         {
                 "course": "AI for Business",
+                "learn": "ai",
                 "description": "Introduces predictive and generative AI models, hyperparameter tuning, ensemble techniques, and their strategic applications to automate and optimize business operations.",
                 "topics": [
                         "Model Fitting (Right fit, underfit, overfit, bias-variance errors)",
@@ -1141,6 +1154,7 @@ const portfolioData = {
         },
         {
                 "course": "Business Excellence for Competitive Advantage",
+                "learn": "excellence",
                 "description": "Equips students with Quality and Lean tools/frameworks to eliminate waste, design value stream flows, and initiate excellence journeys in manufacturing and service enterprises.",
                 "topics": [
                         "Quality in Business (Seven QC Tools, Seven Management Tools, COPQ, Six Sigma)",
@@ -1153,6 +1167,7 @@ const portfolioData = {
         },
         {
                 "course": "Application Building using AI",
+                "learn": "apps",
                 "description": "An interactive, project-based curriculum focused on developing autonomous agentic workflows, custom workspace skills, and custom AI applications powered by Antigravity.",
                 "topics": [
                         "Agentic AI Architecture & Capabilities (Autonomous decision loops, planning mechanics, memory systems, and multi-agent coordination)",
@@ -1164,49 +1179,372 @@ const portfolioData = {
     testimonials: [
         {
                 "text": "Working with Prof. Narassima feels like a blessing. He understands the requirements very well and always try his best to deliver the best possible outputs matching the requirements. \n\nHe is always just a call away to resolve any kind of queries and provide the best assistance to resolve the queries as soon as possible. \n\nNever had a second thought for seeking his guidance. He is always approachable which makes it very smooth and easy to cooperate with him to deliver the course.\n\nCheers to him for all of this, it makes me feel like working more with him and delivering more courses with him in future to deliver the best output. \n\nThankyou so much sir for always helping me and for all the guidance that you provided. I have learnt a lot of things from you and I cherish them a lot.",
-                "author": "Archit, Asst. Manager - Operations"
+                "author": "Archit, Asst. Manager - Operations",
+                "area": "ops"
         },
         {
-                "text": "Students consistently praise Prof. Narassima's exceptional clarity and patience, particularly noting his willingness to explain concepts multiple times and resolve every query without hesitation. His ability to make operations management highly intuitive and accessible for students from non-engineering backgrounds makes him one of the most respected and supportive professors on campus.",
-                "author": "Production & Operations Management"
+                "text": "I come from an agriculture background, so production and operation is very new for me, but he explained everything so nicely that I am pretty confident about the subject, and no matter how many times students ask doubts he patiently handled that and explained everything multiple times.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
         },
         {
-                "text": "Highly appreciated for his student-centric teaching style and unparalleled patience. Students value his approach of personally checking in on each individual's understanding during classes and providing exhaustive guidance. His sessions are described as extremely interactive, encouraging, and deeply practical.",
-                "author": "Logistics & Distribution Management"
+                "text": "The depth of knowledge of the professor and the clarity while teaching made the concepts and process easy to understand. Additionally, the hands-on practice helped me to understand more clearly how to build an application and to use it to enhance my portfolio.",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
         },
         {
-                "text": "Described as the absolute best in teaching simulation modeling and tools with simplicity and depth. Students laud his experiential learning approach, clear connect between theory and industry application, and his constant availability to guide students through hands-on labs and problem-solving.",
-                "author": "Business Process & Operations Simulation"
+                "text": "Sir made us understand the topics in depth and would repeat multiple times whenever asked without feeling annoyed. That’s what I liked the most. It felt welcoming to ask him doubts.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
         },
         {
-                "text": "Lauded for breaking down complex optimization algorithms, mathematical modeling, and decision-making frameworks into highly structured and logical concepts. Students appreciate his rigorous analytical approach, real-world scenario analysis, and excellent course organization.",
-                "author": "Optimisation Techniques & Business Models"
+                "text": "The way of teaching, explanation of concepts, provoking thought process among students - these all were fantastically done. The teaching method was quite engaging and interactive. Looking forward to be taught by Sir in upcoming terms as well.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
         },
         {
-                "text": "Praised for delivering highly structured, engaging, and practical sessions that make advanced Excel operations simple to master. Students highlight his incredible patience in handling all doubts, the excellent resources provided, and his supportive nature in building strong foundational analytics skills.",
-                "author": "Computer Applications in Business & Excel Boot Camps"
+                "text": "I have to appreciate the faculty patience in answering everyone’s doubts, particularly coming to each student and checking their understanding. One of the best student centric faculty Great Lakes have.",
+                "author": "Logistics and Distribution Management, PGDM 2024-26",
+                "area": "ops"
         },
         {
-                "text": "Highly recommended for his practical insights into consulting frameworks, unstructured problem solving, and technological integration. Students value the strategic thinking exercises, industry-relevant case discussions, and his engaging style that mirrors actual consulting roles.",
-                "author": "Technology & Management Consulting"
+                "text": "Sir was the absolute best in teaching the subject and always helpful. He taught the processes with simplicity and extended a helping hand whenever we had any problems.",
+                "author": "Business Process Simulation, PGPM 2025-26",
+                "area": "sim"
         },
         {
-                "text": "Highly regarded for challenging students to push their cognitive boundaries and apply out-of-the-box abstract thinking. The course is highlighted as highly engaging, intellectually stimulating, and extremely effective in sharpening logical reasoning and structured problem-solving skills.",
-                "author": "Competitive Problem Solving & Abstract Thinking"
+                "text": "Being someone from a mechanical engineering background, I happened to find this course very relatable. Narassima sir was able to remind me as to why I chose mechanical engineering and the beauty of it. The aspect of the course that I found most insightful is that it constantly finds ways to improve efficiency and boosts the problem solving mindset. This is a very important skill to have irrespective of which domain one wishes to pursue and sir did a splendid job in cultivating it.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
         },
         {
-                "text": "Lauded for explaining complex mathematical, algebraic, and quantitative models with ease and structured clarity. His supportive, friendly, and approachable teaching style helps build strong confidence in analytics, ensuring every student has a solid foundation for decision-making.",
-                "author": "Quantitative Skills & Algebra"
+                "text": "Professor was the most approachable teacher from Term 1. He was always available to clear out doubts at the earliest. He made operations feel like a cakewalk.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
         },
         {
-                "text": "Lauded for integrating crucial green methodologies, carbon footprint assessment, and circular economy practices into supply chain management. Students value his modern, forward-thinking perspective and the practical case studies on sustainable operations.",
-                "author": "Sustainable Practices & Operations"
+                "text": "I absolutely loved the enthusiasm and the energy with which Dr. Narassima taught us in the class. His concept clarity and ability to convey his thoughts is exemplary. I am looking forward to learn many more courses from him in future.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
         },
         {
-                "text": "Commended for delivering rich, insightful, and practical learning experiences. Students value his structured delivery, patience in resolving queries, and the strong real-world context he integrates into every session, making complex logistics networks easy to conceptualize.",
-                "author": "Supply Chain & Logistics Management"
+                "text": "This professor is someone who every student wishes to be taught by.",
+                "author": "Operations Simulation, PGDM 2024-26",
+                "area": "sim"
+        },
+        {
+                "text": "Best Prof ever with empathy for students and practical teaching methodology.",
+                "author": "Operations Simulation, PGDM 2024-26",
+                "area": "sim"
+        },
+        {
+                "text": "Very helpful and knowledgeable professor. Clears our doubts on the spot.",
+                "author": "Business Process Simulation, PGPM 2025-26",
+                "area": "sim"
+        },
+        {
+                "text": "Narassima sir’s teaching style is the best.",
+                "author": "Enterprise Resource Planning, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "Highly appreciated the patience and diligence with which the lessons were imparted. The desire to walk up to every person to help them out was laudable. [...]",
+                "author": "Excel, PGPM 2024-25",
+                "area": "excel"
+        },
+        {
+                "text": "Having this course as case based and on the basis of simulation was really good.",
+                "author": "Sustainable Practices in Supply Chain, PGDM 2023-25",
+                "area": "ops"
+        },
+        {
+                "text": "Took the class all together, made sure that each and everyone is understanding the concept and not getting stuck somewhere. Very communicative and an empathetic mentor. Sir is very approachable and friendly.",
+                "author": "Excel, PGDM 2022-24",
+                "area": "excel"
+        },
+        {
+                "text": "Confined, precise and clear scope of learning, without overloading with loads of information.",
+                "author": "Logistics and Distribution Management, PGDM 2024-26",
+                "area": "ops"
+        },
+        {
+                "text": "I thoroughly enjoyed the analytics session. It was insightful, well-structured, and engaging from start to finish.",
+                "author": "Art & Science of Data Storytelling (with AI), Online PGDM, 2025",
+                "area": "ai"
+        },
+        {
+                "text": "Very helpful, explained well and gained good knowledge.",
+                "author": "Competitive Problem Solving and Abstract Thinking, PGDM 2024-26",
+                "area": "think"
+        },
+        {
+                "text": "Sir teaches with a lot of patience and gives real life examples that makes the subject more understandable. [...]",
+                "author": "Logistics and Distribution Management, PGDM 2023-25",
+                "area": "ops"
+        },
+        {
+                "text": "Sir is extremely cooperative and approachable. Every subject should be taught by sir.",
+                "author": "Operations Simulation, PGDM 2023-25",
+                "area": "sim"
+        },
+        {
+                "text": "Narassima sir is an excellent teacher. But we need more classes for Python. Can the program office arrange SQL and Power BI classes with sir? That shall be great. Sir is very helpful.",
+                "author": "Python, PGDM 2022-24",
+                "area": "excel"
+        },
+        {
+                "text": "Course is to the point and articulate.",
+                "author": "Logistics and Distribution Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "Excellent class, very informative and useful. Clear and good explanation. Effective guidance, quick and responsive to solve the doubts, and an active person and friendly professor.",
+                "author": "Excel Boot Camp, PGPM Flex 2022-24",
+                "area": "excel"
+        },
+        {
+                "text": "My mentor helped me in each and every aspect about my career.",
+                "author": "Student Mentoring Programme, PGPM 2024-25",
+                "area": "mentor"
+        },
+        {
+                "text": "Sir teaches really, really well.",
+                "author": "Optimization Business Model, PGDM 2024-26",
+                "area": "sim"
+        },
+        {
+                "text": "Just the best faculty. Best person. Most supportive faculty.",
+                "author": "Sustainable Operations, PGDM 2022-24",
+                "area": "ops"
+        },
+        {
+                "text": "Very concise, and Narassima Sir cleared all the essential concepts within 3 hours. He also spent 1 class entirely on theory and another entirely on hands-on, which was great. Also great 1 on 1 doubt and issue clearing during the hands-on.",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
+        },
+        {
+                "text": "Sessions are very interactive and in depth on algebra. The faculty is really nice and supportive. He clarifies all the doubts whenever asked. Explains everything clearly.",
+                "author": "Quants - Linear Algebra, PGDM 2022-24",
+                "area": "excel"
+        },
+        {
+                "text": "Shared more information about sustainable operations, and simulation software was very useful to understand the concepts. Thanks for the time series part and simulation software.",
+                "author": "Sustainable Operations, PGPM Flex 2021-23",
+                "area": "ops"
+        },
+        {
+                "text": "Professor Narassima is the best at teaching the subject.",
+                "author": "Optimisation Techniques for Decision Making, Online PGDM, 2025",
+                "area": "sim"
+        },
+        {
+                "text": "Narassima sir is the best professor a student could get. He explained everything very patiently and clarified even the silliest of doubts without any hesitation.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "Learned a lot about using AI for storytelling and prompt engineering. Prof. Narassima gave a lot of insights, which are helpful.",
+                "author": "Art & Science of Data Storytelling (with AI), Online PGDM, 2025",
+                "area": "ai"
+        },
+        {
+                "text": "Though the course is challenging, Sir is very welcoming towards any doubts arising in the course. He has in-depth knowledge and is helpful in assisting for the same.",
+                "author": "Enterprise Resource Planning, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "The teaching method is very effective, and he is very approachable. He is very understanding and patient with students. The quality of his teaching is very nice.",
+                "author": "Excel, PGPM 2024-25",
+                "area": "excel"
+        },
+        {
+                "text": "The course was very effective and helped us learn a new tool.",
+                "author": "Business Process Simulation, PGPM 2025-26",
+                "area": "sim"
+        },
+        {
+                "text": "Faculty pays lots of [attention] to individual students and explains concepts in a simple understandable way.",
+                "author": "Sustainable Practices in Supply Chain, PGDM 2023-25",
+                "area": "ops"
+        },
+        {
+                "text": "Was able to connect easily with the professor (Narassima Sir) for any doubts. He wanted every one of us to understand and took the time and effort to make it possible.",
+                "author": "Excel, PGDM 2022-24",
+                "area": "excel"
+        },
+        {
+                "text": "Everything that we studied in class will be effective in our careers going forward.",
+                "author": "Logistics and Distribution Management, PGDM 2024-26",
+                "area": "ops"
+        },
+        {
+                "text": "The faculty explained the use and significance of the tools very well along with the applications in real life. It was made easy to understand with each step that followed.",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
+        },
+        {
+                "text": "His teaching methodology is the most valuable aspect of the course.",
+                "author": "Operations Simulation, PGDM 2024-26",
+                "area": "sim"
+        },
+        {
+                "text": "The CPSAT session was highly engaging, offering a range of challenging problems that promoted deep critical thinking and abstract problem-solving. The instructor explained concepts clearly, and the pace was appropriate, allowing us to grasp the material without feeling rushed. [...] Overall, the session was insightful and provided valuable skills for tackling complex problems.",
+                "author": "Competitive Problem Solving and Abstract Thinking, PGDM 2024-26",
+                "area": "think"
+        },
+        {
+                "text": "Faculty is knowledgeable about the subject, and helps solve doubts and queries.",
+                "author": "Logistics and Distribution Management, PGDM 2023-25",
+                "area": "ops"
+        },
+        {
+                "text": "Excellent content. The course was very good. For a beginner in Excel like me, it helped a lot. Professor explained our doubts in detail.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "Has good knowledge of the subject and helps students with a lot of useful content.",
+                "author": "Sustainable Operations, PGPM Flex 2021-23",
+                "area": "ops"
+        },
+        {
+                "text": "Very good. Sir is very patient and makes sure we understand the classes.",
+                "author": "Operations Simulation, PGDM 2023-25",
+                "area": "sim"
+        },
+        {
+                "text": "Dr. Narassima was great in teaching both Python and Excel, where he was really calm and helped each student to overcome the doubts.",
+                "author": "Excel, PGPM 2024-25",
+                "area": "excel"
+        },
+        {
+                "text": "Explored different aspects of AI. An engaging and wonderful session conducted by Narassima sir.",
+                "author": "Art & Science of Data Storytelling (with AI), Online PGDM, 2025",
+                "area": "ai"
+        },
+        {
+                "text": "The sessions were great. Sir was kind enough to repeat things many times just to make us understand. We understood a lot of things and as a whole it was a great session.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "Continuous support and learning given by the professor.",
+                "author": "Enterprise Resource Planning, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "Good professor who puts extra efforts in teaching every student.",
+                "author": "Optimization Business Model, PGDM 2024-26",
+                "area": "sim"
+        },
+        {
+                "text": "He explained well and cleared all doubts while also making the learning fun without compromising the quality.",
+                "author": "Excel, PGPM 2024-25",
+                "area": "excel"
+        },
+        {
+                "text": "Really helpful session. Sir explained with a lot of patience and even individually to students.",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
+        },
+        {
+                "text": "The professor gave us a good heads-up for pre-read sessions, which allowed us to focus and get a good understanding of the materials provided. He always explained concepts with clarity and gave time to each question any student had.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "Narassima sir was really well prepared for all the class. He gives personalized attention to everyone who needs help. [...] He made Excel look easier.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "It is good to have someone to rely on. Narassima Sir is always available for us. He has a lot of good advice for us.",
+                "author": "Student Mentoring Programme, PGPM 2024-25",
+                "area": "mentor"
+        },
+        {
+                "text": "The course was highly valuable as it combined clear concepts with practical learning. Real-life examples, interactive discussions, and activities made it easier to understand, apply, and connect the subject with everyday situations.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "I used to think I am friendly with Excel, but sir helped me realize that Excel is a way too broad concept. His method was too good.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "He is an amazing guide and his understanding of the subjects is incredible. He is very patient with us and is best at what he does.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "This was an informative learning experience greatly enhanced by the faculty’s practical expertise. I gained a strong understanding of various AI LLMs and learned how to utilize them more efficiently.",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
+        },
+        {
+                "text": "Really enjoyed his way of teaching.",
+                "author": "Competitive Problem Solving and Abstract Thinking, PGDM 2024-26",
+                "area": "think"
+        },
+        {
+                "text": "Had a great time learning operation concepts from Narassima Sir.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "His way of teaching was brilliant. He gave extra effort to teach students using Mac laptops, that was commendable.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "Best professor. Always helps out each and every student clear the doubts.",
+                "author": "Operations Simulation, PGDM 2023-25",
+                "area": "sim"
+        },
+        {
+                "text": "Makes the class lively, and doesn’t make the passing of time visible.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "I felt this was the course that we needed in Analytics because we were taught the actual use of AI using hands on experience. This should have been an actual course and not just 2 classes.",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
+        },
+        {
+                "text": "Professor goes out of his way to ensure students get to really learn from the subject.",
+                "author": "Operations Simulation, PGDM 2024-26",
+                "area": "sim"
+        },
+        {
+                "text": "Very good faculty. Makes students feel comfortable. Gives enough time to absorb content.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "It was quite comprehensive with many case studies which presented real business scenarios. It helped us think beyond theory.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
         }
 ],
+    learning: {"topics": 106, "courses": [
+        {"id": "pom", "name": "Production & Operations Management", "blurb": "Capacity, queues, projects, forecasts and stock: the everyday numbers behind every good or service.", "topics": 14},
+        {"id": "optimisation", "name": "Optimisation Techniques & Business Models", "blurb": "Turn a business choice into limits and a goal, then find the best answer and see why it is best.", "topics": 8},
+        {"id": "simulation", "name": "Operations Simulation", "blurb": "Test a network, a stock rule or a crisis on the computer before you pay for it in real life.", "topics": 7},
+        {"id": "process-simulation", "name": "Business Process Simulation", "blurb": "Move from fixed numbers to uncertainty, and find the bottleneck before customers do.", "topics": 8},
+        {"id": "excellence", "name": "Business Excellence for Competitive Advantage", "blurb": "Find the loss, find the cause, fix the flow, and keep the gain.", "topics": 15},
+        {"id": "logistics", "name": "Logistics & Distribution Management", "blurb": "Where to keep stock, how to move it, and what service really costs.", "topics": 14},
+        {"id": "supplychain", "name": "Supply Chain & Logistics Management", "blurb": "Design, buy, plan and protect the chain from supplier to customer.", "topics": 12},
+        {"id": "erp", "name": "Enterprise Resource Planning", "blurb": "Follow one order through sales, stores, buying, the shop floor and the accounts.", "topics": 10},
+        {"id": "ai", "name": "AI for Business", "blurb": "How models learn, how they fail, and how to judge them before you trust them.", "topics": 10},
+        {"id": "apps", "name": "Application Building using AI", "blurb": "Plan, brief, check and run small tools and agents that solve a real problem.", "topics": 7},
+        {"id": "sustain", "name": "Sustainable Operations & Supply Chain Practices", "blurb": "Measure the carbon and the waste, then find the changes that pay.", "topics": 11},
+        {"id": "story", "name": "Art & Science of Data Storytelling (with AI)", "blurb": "Pick the right picture, remove the noise, and say what it means.", "topics": 6},
+        {"id": "techcon", "name": "Technology Consulting", "blurb": "Decide what to buy, what to rent, when it pays, and whether people will use it.", "topics": 8},
+        {"id": "ups", "name": "Unstructured Problem Solving & Management Consulting", "blurb": "Turn a vague problem into parts you can test, fix and explain.", "topics": 8},
+        {"id": "cps", "name": "Competitive Problem Solving and Abstract Thinking", "blurb": "Estimate, update, and think one move ahead of the obvious answer.", "topics": 7}
+]},
     experience: [
         {
                 "title": "Assistant Professor",
@@ -1462,6 +1800,10 @@ const portfolioData = {
         }
 ],
     certifications: [
+        {
+                "name": "oneAPI Innovator, Intel Software Innovator Program",
+                "issuer": "Intel"
+        },
         {
                 "name": "Training the Trainer Program on SAP HANA S4",
                 "issuer": "GLIM, May 2026"

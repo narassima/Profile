@@ -40,7 +40,7 @@
     <!-- Redesign layer (loaded last; remove this line to revert) -->
     <link rel="stylesheet" href="css/redesign.css?v=2.4.5">
     <!-- Fluent layer: Windows 11 / Microsoft Fluent 2 look (remove this line, or the theme-fluent body class, to revert) -->
-    <link rel="stylesheet" href="css/fluent.css?v=1.6.2">
+    <link rel="stylesheet" href="css/fluent.css?v=1.7.9">
     <link rel="stylesheet" href="css/fluent-icons.css?v=1.0.0">
     <meta name="theme-color" content="#0078D4">
 
@@ -185,7 +185,7 @@
     <!-- Navbar -->
     <header class="navbar">
         <div class="nav-container">
-            <a href="#home" class="nav-logo">Dr. Narassima M.S.</a>
+            <a href="index.html" class="nav-logo" title="Go to Home">Dr. Narassima M.S.</a>
             
             <div class="nav-scroll-container">
                 <button class="nav-scroll-btn scroll-left" id="nav-scroll-left" aria-label="Scroll left">
@@ -347,7 +347,7 @@
                                 <i class="fas fa-file-invoice"></i>
                             </div>
                             <div>
-                                <h4 class="stat-number" data-target="75" style="font-size: 1.3rem; font-weight: 800; color: var(--text-primary); margin: 0; line-height: 1.2;">75</h4>
+                                <h4 class="stat-number" data-target="77" style="font-size: 1.3rem; font-weight: 800; color: var(--text-primary); margin: 0; line-height: 1.2;">77</h4>
                                 <p style="font-size: 0.7rem; color: var(--text-secondary); font-weight: 700; margin: 0.15rem 0 0; text-transform: uppercase; letter-spacing: 0.5px;">Publications</p>
                             </div>
                         </div>
@@ -402,7 +402,7 @@
                                 <i class="fas fa-quote-right"></i>
                             </div>
                             <div>
-                                <h4 id="scholar-citations" class="stat-number" data-target="613" style="font-size: 1.3rem; font-weight: 800; color: var(--text-primary); margin: 0; line-height: 1.2;">613</h4>
+                                <h4 id="scholar-citations" class="stat-number" data-target="614" style="font-size: 1.3rem; font-weight: 800; color: var(--text-primary); margin: 0; line-height: 1.2;">614</h4>
                                 <p style="font-size: 0.7rem; color: var(--text-secondary); font-weight: 700; margin: 0.15rem 0 0; text-transform: uppercase; letter-spacing: 0.5px;">Citations</p>
                             </div>
                         </div>
@@ -421,12 +421,64 @@
 
                     <div class="glass-card detail-card">
                         <div class="card-header">
+                            <i class="fas fa-bullseye"></i>
+                            <h3>Objective</h3>
+                        </div>
+                        <p>To mentor, inspire and empower students beyond academics to facilitate them to meaningfully contribute to humanity. He is equally committed to research to bridge theory and practice, enable informed policymaking and evidence-based business decisions.</p>
+                    </div>
+
+                    <div class="glass-card detail-card">
+                        <div class="card-header">
                             <i class="fas fa-user-circle"></i>
                             <h3>About</h3>
                         </div>
-                        <p>Dr. Narassima M.S. is an Assistant Professor of Operations at the Great Lakes Institute of Management, Chennai, specializing in Operations Management, Supply Chain Management and Resilience, and Stochastic Simulation Modelling. Driven by a passion to bridge rigorous theory and business practice, his research focuses on developing evidence-based models for complex systems in healthcare, manufacturing, and public policy. He has authored 75 publications so far, including 2 books, with peer-reviewed articles in top-tier journals (such as Production Planning and Control, Supply Chain Management, Nature's Scientific Reports, BMJ Open, and others) and the textbook 'Design Thinking with Problem-Solving Techniques' with PHI Learning. He has also managed key research projects in collaboration with UNICEF and the Government of Tamil Nadu. Alongside his academic role, he has undertaken consulting assignments for various SMEs and manufacturing firms, offering solutions that span simulation and modelling, lean implementation, digitisation and process improvement. This work is reflected in his published industry case studies, from lean and simulation-led productivity gains in mould shops, foundries and multi-model assembly lines to a digital twin-driven SimLean-TRIZ framework for cold room door production and an integrated Lean-IoT-business intelligence model for the manufacturing shop floor.</p>
+                        <p>Dr. Narassima M.S. is an Assistant Professor of Operations at the Great Lakes Institute of Management, Chennai, specializing in Operations Management, Supply Chain Management and Resilience, and Stochastic Simulation Modelling. Driven by a passion to bridge rigorous theory and business practice, his research focuses on developing evidence-based models for complex systems in healthcare, manufacturing, and public policy. He has authored 77 publications so far, including 2 books, with peer-reviewed articles in top-tier journals (such as Production Planning and Control, Supply Chain Management, Nature's Scientific Reports, BMJ Open, and others) and the textbook 'Design Thinking with Problem-Solving Techniques' with PHI Learning. He has also managed key research projects in collaboration with UNICEF and the Government of Tamil Nadu. Alongside his academic role, he has undertaken consulting assignments for various SMEs and manufacturing firms, offering solutions that span simulation and modelling, lean implementation, digitisation and process improvement. This work is reflected in his published industry case studies, from lean and simulation-led productivity gains in mould shops, foundries and multi-model assembly lines to a digital twin-driven SimLean-TRIZ framework for cold room door production and an integrated Lean-IoT-business intelligence model for the manufacturing shop floor.</p>
                         <p>He serves on the editorial boards of three journals namely the <em>International Journal of Generative AI in Business</em>, the <em>Journal of Intelligent Operations and Analytics</em>, and <em>SN Business &amp; Economics</em>.</p>
                         <p>Across the PGDM, PGPM and executive programmes at Great Lakes, he has taught multiple courses (listed below), with an average student feedback of around 4.5 out of 5.</p>
+                    </div>
+
+                    <!-- Teaching Resources: featured interactive abstracts -->
+                    <div class="glass-card detail-card home-learn">
+                        <div class="home-learn-head">
+                            <div>
+                                <h2><i class="fas fa-chalkboard-teacher"></i> Teaching Resources</h2>
+                                <p>Open a topic, move the controls and watch the idea work. <span id="home-learn-count">106 topics across 15 courses.</span></p>
+                            </div>
+                            <a href="learn/index.html" class="rd-btn-primary">See all topics <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="home-learn-grid">
+                            <a class="home-learn-tile" href="learn/index.html#/pom/queue">
+                                <img src="assets/img/learn/queue.svg" alt="" width="680" height="400">
+                                <strong>Waiting lines</strong>
+                                <span>Why does the queue explode when staff are almost fully busy?</span>
+                            </a>
+                            <a class="home-learn-tile" href="learn/index.html#/simulation/gfa">
+                                <img src="assets/img/learn/gfa.svg" alt="" width="680" height="400">
+                                <strong>Greenfield analysis</strong>
+                                <span>Where should the warehouses go, and how many?</span>
+                            </a>
+                            <a class="home-learn-tile" href="learn/index.html#/excellence/control">
+                                <img src="assets/img/learn/control.svg" alt="" width="680" height="400">
+                                <strong>Control chart</strong>
+                                <span>Is it just noise, or has something changed?</span>
+                            </a>
+                            <a class="home-learn-tile" href="learn/index.html#/logistics/bullwhip">
+                                <img src="assets/img/learn/bullwhip.svg" alt="" width="680" height="400">
+                                <strong>Bullwhip effect</strong>
+                                <span>Customers buy steadily. Why does the factory panic?</span>
+                            </a>
+                            <a class="home-learn-tile" href="learn/index.html#/optimisation/lp">
+                                <img src="assets/img/learn/lp.svg" alt="" width="680" height="400">
+                                <strong>Linear programming</strong>
+                                <span>With limited hours, what mix of products earns the most?</span>
+                            </a>
+                            <a class="home-learn-tile" href="learn/index.html#/ai/fit">
+                                <img src="assets/img/learn/fit.svg" alt="" width="680" height="400">
+                                <strong>Underfit and overfit</strong>
+                                <span>Can a model learn too well?</span>
+                            </a>
+                        </div>
+                        <p class="home-learn-foot"><a href="index.html?tab=teaching&amp;panel=teaching-learn-panel">Browse by course</a><a href="index.html?tab=teaching&amp;panel=teaching-learn-panel&amp;at=learn-videos">Watch the videos</a></p>
                     </div>
 
                     <div class="glass-card detail-card slide-up" style="animation-delay: 0.05s;">
@@ -456,14 +508,6 @@
                             <span style="background: rgba(26, 115, 232, 0.08); color: var(--primary-color); padding: 0.35rem 0.75rem; border-radius: 15px; font-size: 0.85rem; font-weight: 600;"><i class="fas fa-book-open" style="margin-right: 0.25rem;"></i> Quants &ndash; Linear Algebra</span>
                             <span style="background: rgba(26, 115, 232, 0.08); color: var(--primary-color); padding: 0.35rem 0.75rem; border-radius: 15px; font-size: 0.85rem; font-weight: 600;"><i class="fas fa-book-open" style="margin-right: 0.25rem;"></i> Python</span>
                         </div>
-                    </div>
-
-                    <div class="glass-card detail-card">
-                        <div class="card-header">
-                            <i class="fas fa-bullseye"></i>
-                            <h3>Objective</h3>
-                        </div>
-                        <p>To mentor, inspire and empower students beyond academics to facilitate them to meaningfully contribute to humanity. He is equally committed to research to bridge theory and practice, enable informed policymaking and evidence-based business decisions.</p>
                     </div>
 
                     <div class="glass-card detail-card slide-up" style="animation-delay: 0.1s;">
@@ -532,7 +576,7 @@
             </div>
 
             <!-- Research tool: journal finder -->
-            <a href="https://narassima.github.io/JournalFinder/" target="_blank" class="glass-card sim-card sim-feature-card" id="research-tool-journalfinder" style="text-decoration: none; color: inherit; padding: 1.5rem 1.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 1.5rem; border-radius: var(--radius-lg); max-width: 1000px; margin: 0 auto 2.5rem;">
+            <a href="https://narassima.github.io/JournalFinder/" target="_blank" class="glass-card sim-card sim-feature-card" id="research-tool-journalfinder" style="text-decoration: none; color: inherit; padding: 1.5rem 1.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 1.5rem; border-radius: var(--radius-lg); margin: 0 0 2.5rem;">
                 <div class="sim-icon-badge"><i class="fas fa-book-open-reader"></i></div>
                 <div style="flex: 1 1 320px; min-width: 0;">
                     <h3 style="font-size: 1.15rem; font-weight: 700; color: #0f172a; margin: 0 0 0.5rem;">Journal Finder &mdash; Find the Right Journal for Your Manuscript</h3>
@@ -565,7 +609,7 @@
                     <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 1rem 0; display: inline-flex; align-items: center; gap: 0.5rem; color: var(--text-primary);"><i class="fas fa-graduation-cap" style="color: var(--primary-color);"></i> Research Impact</h3>
                     <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; text-align: center;">
                         <div style="background: rgba(26,115,232,0.06); padding: 0.75rem 0.25rem; border-radius: 12px; border: 1px solid rgba(26,115,232,0.1);">
-                            <div id="scholar-citations-impact" style="font-size: 1.5rem; font-weight: 700; color: var(--primary-color);">613</div>
+                            <div id="scholar-citations-impact" style="font-size: 1.5rem; font-weight: 700; color: var(--primary-color);">614</div>
                             <div style="font-size: 0.7rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.5px; margin-top: 0.25rem;">Citations</div>
                         </div>
                         <div style="background: rgba(52,168,83,0.06); padding: 0.75rem 0.25rem; border-radius: 12px; border: 1px solid rgba(52,168,83,0.1);">
@@ -579,7 +623,7 @@
                     </div>
                     <div style="text-align: center; margin-top: 1rem;">
                         <a href="https://scholar.google.com/citations?user=RDFCAzYAAAAJ&hl=en" target="_blank" style="font-size: 0.8rem; font-weight: 600; color: var(--primary-color); text-decoration: none; display: inline-flex; align-items: center; gap: 0.25rem;">Google Scholar Profile <i class="fas fa-external-link-alt" style="font-size: 0.7rem;"></i></a>
-                        <div id="scholar-updated" style="font-size: 0.7rem; color: var(--text-secondary); margin-top: 0.35rem;">Updated 25 Dec 2026</div>
+                        <div id="scholar-updated" style="font-size: 0.7rem; color: var(--text-secondary); margin-top: 0.35rem;">Updated 26 Dec 2026</div>
                     </div>
                 </div>
             </div>
@@ -639,7 +683,7 @@
             </div>
 
             <!-- Global Research Collaborators Card -->
-            <div class="glass-card" style="margin: 2.5rem auto 0; max-width: 1200px; padding: 2rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); z-index: 5; position: relative;">
+            <div class="glass-card" style="margin: 2.5rem 0 0; padding: 2rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); z-index: 5; position: relative;">
                 <div class="card-header" style="margin-bottom: 1.25rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
                     <div style="display: flex; align-items: center; gap: 0.75rem;">
                         <i class="fas fa-handshake" style="color: var(--primary-color); font-size: 1.3rem;"></i>
@@ -1499,6 +1543,8 @@
             <div style="display: flex; justify-content: center;">
                 <div class="collab-tabs sub-tabs" role="tablist" aria-label="Teaching and mentoring">
                     <button class="collab-tab-btn sub-tab-btn active" data-panel="teaching-courses-panel" role="tab"><i class="fas fa-chalkboard-teacher"></i> Courses &amp; Feedback</button>
+                    <button class="collab-tab-btn sub-tab-btn" data-panel="teaching-testimonials-panel" role="tab"><i class="fas fa-quote-left"></i> Testimonials</button>
+                    <button class="collab-tab-btn sub-tab-btn" data-panel="teaching-learn-panel" role="tab"><i class="fas fa-lightbulb"></i> Teaching Resources</button>
                     <button class="collab-tab-btn sub-tab-btn" data-panel="teaching-research-panel" role="tab"><i class="fas fa-user-graduate"></i> Student Research</button>
                 </div>
             </div>
@@ -1507,25 +1553,18 @@
                 <div class="teaching-grid">
                     <div class="glass-card content-card word-cloud-card">
                         <div class="card-header">
-                            <i class="fas fa-book-open"></i>
-                            <h3>Course Overview & Topics</h3>
+                            <i class="fas fa-chalkboard-teacher"></i>
+                            <h3>Teaching Approach</h3>
                         </div>
-                        <div class="course-topics-container" id="course-topics-list">
-                            <!-- Populated by JS -->
-                        </div>
-                    </div>
-
-                    <div class="glass-card content-card word-cloud-card">
-                        <div class="card-header">
-                            <i class="fas fa-quote-left"></i>
-                            <h3>Testimonials</h3>
-                        </div>
-                        <div id="testimonials-container" class="testimonials-grid">
-                            <!-- Populated by JS -->
+                        <div class="approach-grid">
+                            <div><strong>The decision comes before the method</strong><p>Each topic opens with a choice a manager has to make. The formula follows once the class can see why it is needed.</p></div>
+                            <div><strong>Students learn by deciding</strong><p>They locate warehouses, run a supply network, cut a changeover or plan an ERP roll-out, and then defend the result.</p></div>
+                            <div><strong>Nobody is left behind</strong><p>Help comes to the student&rsquo;s desk, and a concept is repeated as often as it is needed.</p></div>
+                            <div><strong>Evaluation is open and fair</strong><p>Students of Production and Operations Management (PGDM 2025-27) rated fairness in evaluation 4.85 out of 5.</p></div>
                         </div>
                     </div>
 
-                    <div class="glass-card content-card word-cloud-card">
+                    <div class="glass-card content-card teach-half">
                         <div class="card-header">
                             <i class="fas fa-comment-dots"></i>
                             <h3>Student Feedback Highlights</h3>
@@ -1535,7 +1574,7 @@
                         </div>
                     </div>
 
-                    <div class="glass-card content-card word-cloud-card">
+                    <div class="glass-card content-card teach-half">
                         <div class="card-header" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
                             <div style="display: flex; align-items: center; gap: 0.75rem;">
                                 <i class="fas fa-chalkboard-teacher"></i>
@@ -1565,6 +1604,70 @@
                         </div>
                     </div>
 
+                    <div class="glass-card content-card word-cloud-card">
+                        <div class="card-header">
+                            <i class="fas fa-book-open"></i>
+                            <h3>Course Overview & Topics</h3>
+                        </div>
+                        <div class="course-topics-container" id="course-topics-list">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div id="teaching-testimonials-panel" class="collab-tab-content sub-tab-panel">
+                <div class="glass-card content-card">
+                    <div class="card-header">
+                        <i class="fas fa-quote-left"></i>
+                        <h3>Testimonials</h3>
+                    </div>
+                    <p class="learn-note">Student comments come from anonymous course and mentoring feedback. Spelling and punctuation are lightly corrected, and [...] marks words left out.</p>
+                    <div class="quote-filter" id="testimonials-filter" role="group" aria-label="Show testimonials for"></div>
+                    <div id="testimonials-container"></div>
+                </div>
+            </div>
+
+            <!-- Teaching Resources: interactive topic abstracts and videos -->
+            <div id="teaching-learn-panel" class="collab-tab-content sub-tab-panel">
+                <div class="teaching-grid">
+                    <div class="glass-card content-card word-cloud-card">
+                        <div class="card-header">
+                            <i class="fas fa-lightbulb"></i>
+                            <h3>Interactive Topic Abstracts</h3>
+                        </div>
+                        <p class="learn-note">One idea on one page. Move a slider, see what changes, and try the question at the end. <span id="learn-count"></span> Free to use, with no sign-in.</p>
+                        <div class="learn-tiles" id="learn-tiles">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+
+                    <div class="glass-card content-card word-cloud-card" id="learn-videos">
+                        <div class="card-header">
+                            <i class="fas fa-play"></i>
+                            <h3>Videos</h3>
+                        </div>
+                        <div class="reel-grid">
+                            <div class="reel">
+                                <video controls playsinline preload="none" width="576" height="1024" poster="assets/video/analytics-minute-p-value.jpg" aria-label="Analytics Minute: the p-value trap">
+                                    <source src="assets/video/analytics-minute-p-value.mp4" type="video/mp4">
+                                </video>
+                                <h4>The p-value trap</h4>
+                                <p>What does p &lt; 0.05 really say? A short explanation with coin tosses, fertiliser trials and India&rsquo;s run of lost tosses in cricket.</p>
+                                <p class="reel-by">Analytics Minute, with the Analytics Club, Great Lakes Institute of Management, Chennai. 1 minute 33 seconds.</p>
+                            </div>
+                            <div class="reel">
+                                <a class="reel-cover" href="https://www.instagram.com/reel/DbYP_UiBWxn/" target="_blank" rel="noopener" data-reel="DbYP_UiBWxn" aria-label="Play the video: Rating the AI tools">
+                                    <img src="assets/video/reel-ai-tools.jpg" alt="" width="576" height="1024" loading="lazy">
+                                    <span class="reel-play">Play</span>
+                                </a>
+                                <h4>Rating the AI tools</h4>
+                                <p>Which AI tools deserve the top spot for students? A quick ranking of ChatGPT, Claude, Gemini, Perplexity, Grok, Copilot and more.</p>
+                                <p class="reel-by">Great Lakes Chennai on Instagram. 2 minutes 5 seconds.</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -1577,7 +1680,7 @@
                     <button id="mentorship-search-clear" style="position: absolute; right: 1.25rem; background: none; border: none; color: var(--text-secondary); font-size: 1.1rem; cursor: pointer; display: none; transition: var(--transition);"><i class="fas fa-times"></i></button>
                 </div>
 
-                <div id="projects-container" style="max-width: 1000px; margin: 0 auto;">
+                <div id="projects-container">
                     <!-- Populated by JS -->
                 </div>
             </div>
@@ -1646,7 +1749,7 @@
                 </div>
             </div>
 
-            <div id="simulations-grid" style="max-width: 1200px; margin: 0 auto;">
+            <div id="simulations-grid">
 
                 <div class="sim-category">
                     <h3 class="sim-cat-title">Operations Research &amp; Optimization <span class="sim-cat-count">7 tools</span></h3>
@@ -1992,6 +2095,26 @@
                     <!-- Populated by JS -->
                 </div>
             </div>
+
+            <div class="glass-card content-card mt-2" id="lattitude-reel">
+                <div class="card-header">
+                    <i class="fas fa-masks-theater"></i>
+                    <h3>Lattitude</h3>
+                </div>
+                <div class="reel-row">
+                    <div class="reel">
+                        <a class="reel-cover" href="https://www.instagram.com/reel/Db_MLOkzeci/" target="_blank" rel="noopener" data-reel="Db_MLOkzeci" aria-label="Play the video: The judge of GGT">
+                            <img src="assets/video/reel-ggt-judge.jpg" alt="" width="576" height="1024" loading="lazy">
+                            <span class="reel-play">Play</span>
+                        </a>
+                    </div>
+                    <div class="reel">
+                        <h4>The judge of GGT</h4>
+                        <p>&ldquo;Do you know the judge of GGT is so cool?&rdquo; A light moment around GGT, the talent event linked to Lattitude, the annual cultural fest of Great Lakes.</p>
+                        <p class="reel-by">lattitude1305 on Instagram. 10 seconds.</p>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <!-- Education & Certifications Section -->
@@ -2023,6 +2146,20 @@
                 </div>
             </div>
 
+            <div class="glass-card content-card mt-2" id="amrita-film">
+                <div class="card-header">
+                    <i class="fas fa-user-graduate"></i>
+                    <h3>My Life My Amrita</h3>
+                </div>
+                <div class="wide-video">
+                    <iframe src="https://www.youtube-nocookie.com/embed/4zgO2UREhnk?rel=0" title="My Life My Amrita: a research scholar in supply chain management (1 minute 30 seconds)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+                    <div>
+                        <p>A short film by Amrita Vishwa Vidyapeetham, Coimbatore, made during the Ph.D. years. It covers life as a research scholar in supply chain management and the facilities on campus.</p>
+                        <p>1 minute 30 seconds. <a href="https://www.youtube.com/watch?v=4zgO2UREhnk" target="_blank" rel="noopener">Watch on YouTube</a></p>
+                    </div>
+                </div>
+            </div>
+
             <div class="glass-card content-card mt-2">
                 <div class="card-header">
                     <i class="fas fa-trophy"></i>
@@ -2042,7 +2179,7 @@
             </div>
 
             <!-- Google Maps, Pexels, & Instagram Photo Contributions Cards -->
-            <div style="max-width: 1200px; margin: 0 auto 2rem; padding: 0 1rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem;">
+            <div style="margin: 0 0 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 1.25rem;">
                 <!-- Google Maps Card -->
                 <a href="https://www.google.com/maps/contrib/116477131380312566240/photos" target="_blank" class="hover-lift" style="text-decoration: none; color: inherit; display: flex; align-items: stretch; border-radius: 0px; overflow: hidden; box-shadow: 0 8px 32px rgba(234,113,10,0.12); border: 1px solid rgba(234,113,10,0.18); transition: all 0.35s ease; background: var(--glass-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);">
                     <!-- Accent strip -->
@@ -2060,7 +2197,7 @@
                     <div style="flex: 1; padding: 1.25rem 1rem; display: flex; flex-direction: column; justify-content: center; gap: 0.3rem;">
                         <span style="font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #e8710a;">Google Maps Contributions</span>
                         <h3 style="font-size: 1.1rem; font-weight: 800; color: var(--text-primary); margin: 0; line-height: 1.25;">87 Million+ Views</h3>
-                        <p style="font-size: 0.8rem; color: var(--text-secondary); margin: 0; line-height: 1.45;">Street & travel photography published globally as Level 8 Local Guide.</p>
+                        <p style="font-size: 0.8rem; color: var(--text-secondary); margin: 0; line-height: 1.45;">Street & travel photography published globally as a Level 7 Local Guide.</p>
                     </div>
                 </a>
 
@@ -2102,116 +2239,305 @@
             </div>
 
             <!-- Curated Masonry Photogrid (Varying Sizes) -->
-            <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); grid-auto-rows: 130px; gap: 0.6rem; grid-auto-flow: dense; padding: 0 1rem 3.5rem;">
-                <a href="https://www.pexels.com/photo/6658866/" target="_blank" class="gallery-item-card grid-span-2-2" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/6658866-800.jpg" data-full="assets/img/gallery_hd/6658866-1600.jpg" decoding="async" alt="Ancient Brihadeeswara Temple, Tanjavur" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
+            <div class="photo-grid">
+                <a href="https://www.pexels.com/photo/4342759/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-2" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4342759/pexels-photo-4342759.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" data-full="https://images.pexels.com/photos/4342759/pexels-photo-4342759.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Colourful temple tower against a blue sky" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
                 </a>
-                <a href="https://www.pexels.com/photo/6658825/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/6658825-800.jpg" data-full="assets/img/gallery_hd/6658825-1600.jpg" decoding="async" alt="Tanjavur Temple Gopuram architecture detail" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
+                <a href="https://www.pexels.com/photo/4354288/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4354288/pexels-photo-4354288.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4354288/pexels-photo-4354288.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Pink zinnia in bloom" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
                 </a>
-                <a href="https://www.pexels.com/photo/4354293/" target="_blank" class="gallery-item-card grid-span-1-2" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4354293-800.jpg" data-full="assets/img/gallery_hd/4354293-1600.jpg" decoding="async" alt="Pondicherry Beach waves close-up" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
+                <a href="https://www.pexels.com/photo/4342610/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4342610/pexels-photo-4342610.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" data-full="https://images.pexels.com/photos/4342610/pexels-photo-4342610.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Camel in silhouette at a desert sunset" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
                 </a>
-                <a href="https://www.pexels.com/photo/4345345/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4345345-800.jpg" data-full="assets/img/gallery_hd/4345345-1600.jpg" decoding="async" alt="Vibrant garden flowers macro shot" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
+                <a href="https://www.pexels.com/photo/4345339/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4345339/pexels-photo-4345339.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4345339/pexels-photo-4345339.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Orange marigold petals" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
                 </a>
-                <a href="https://www.pexels.com/photo/4345349/" target="_blank" class="gallery-item-card grid-span-2-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4345349-800.jpg" data-full="assets/img/gallery_hd/4345349-1600.jpg" decoding="async" alt="Landscape scenic horizon" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
+                <a href="https://www.google.com/maps/contrib/116477131380312566240/photos" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-1" data-source="Google Maps">
+                    <img src="assets/img/maps/vintage-car-ahmedabad-800.jpg" data-full="assets/img/maps/vintage-car-ahmedabad.jpg" alt="Red vintage car, Ahmedabad" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-map-marker-alt"></i></div>
                 </a>
-                <a href="https://www.pexels.com/photo/4345339/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4345339-800.jpg" data-full="assets/img/gallery_hd/4345339-1600.jpg" decoding="async" alt="Lotus pond garden capture" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4345336/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4345336-800.jpg" data-full="assets/img/gallery_hd/4345336-1600.jpg" decoding="async" alt="Creative macro leaf geometry" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4343854/" target="_blank" class="gallery-item-card grid-span-1-2" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4343854-800.jpg" data-full="assets/img/gallery_hd/4343854-1600.jpg" decoding="async" alt="Sunset over college campus grounds" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4343850/" target="_blank" class="gallery-item-card grid-span-2-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4343850-800.jpg" data-full="assets/img/gallery_hd/4343850-1600.jpg" decoding="async" alt="Academic block corridors and lines" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4343843/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4343843-800.jpg" data-full="assets/img/gallery_hd/4343843-1600.jpg" decoding="async" alt="Green campus gardens" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4342685/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4342685-800.jpg" data-full="assets/img/gallery_hd/4342685-1600.jpg" decoding="async" alt="Coastal ocean shoreline Pondicherry" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4342610/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4342610-800.jpg" data-full="assets/img/gallery_hd/4342610-1600.jpg" decoding="async" alt="Beach shoreline shell detail" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4342579/" target="_blank" class="gallery-item-card grid-span-2-2" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4342579-800.jpg" data-full="assets/img/gallery_hd/4342579-1600.jpg" decoding="async" alt="Prag Mahal historic palace archways" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4314536/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4314536-800.jpg" data-full="assets/img/gallery_hd/4314536-1600.jpg" decoding="async" alt="Palace architecture wall carvings" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4314531/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4314531-800.jpg" data-full="assets/img/gallery_hd/4314531-1600.jpg" decoding="async" alt="Prag Mahal structural columns" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4314509/" target="_blank" class="gallery-item-card grid-span-1-2" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4314509-800.jpg" data-full="assets/img/gallery_hd/4314509-1600.jpg" decoding="async" alt="Historic palace watchtower Prag Mahal" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4314501/" target="_blank" class="gallery-item-card grid-span-2-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4314501-800.jpg" data-full="assets/img/gallery_hd/4314501-1600.jpg" decoding="async" alt="Prag Mahal wide courtyard perspective" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4314497/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4314497-800.jpg" data-full="assets/img/gallery_hd/4314497-1600.jpg" decoding="async" alt="Ornate window geometry Prag Mahal" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4314483/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4314483-800.jpg" data-full="assets/img/gallery_hd/4314483-1600.jpg" decoding="async" alt="Clock tower details and clocks" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4314474/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4314474-800.jpg" data-full="assets/img/gallery_hd/4314474-1600.jpg" decoding="async" alt="Kutch palace design architecture" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4314349/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4314349-800.jpg" data-full="assets/img/gallery_hd/4314349-1600.jpg" decoding="async" alt="Temple complex structural pillars" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4314338/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4314338-800.jpg" data-full="assets/img/gallery_hd/4314338-1600.jpg" decoding="async" alt="Palace tower low angle sky perspective" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4314324/" target="_blank" class="gallery-item-card grid-span-2-2" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4314324-800.jpg" data-full="assets/img/gallery_hd/4314324-1600.jpg" decoding="async" alt="Prag Mahal tower low angle grand view" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4314307/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4314307-800.jpg" data-full="assets/img/gallery_hd/4314307-1600.jpg" decoding="async" alt="Kutch architecture designs" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4314305/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4314305-800.jpg" data-full="assets/img/gallery_hd/4314305-1600.jpg" decoding="async" alt="Sunset horizon over Kutch" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4314295/" target="_blank" class="gallery-item-card grid-span-2-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4314295-800.jpg" data-full="assets/img/gallery_hd/4314295-1600.jpg" decoding="async" alt="Wide landscape mountains and valley Kutch" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4314266/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4314266-800.jpg" data-full="assets/img/gallery_hd/4314266-1600.jpg" decoding="async" alt="Rocky mountain terrain click" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/4314261/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4314261-800.jpg" data-full="assets/img/gallery_hd/4314261-1600.jpg" decoding="async" alt="Stone temple detailing" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.pexels.com/photo/6658866/" target="_blank" class="gallery-item-card grid-span-2-2" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/6658866-800.jpg" data-full="assets/img/gallery_hd/6658866-1600.jpg" decoding="async" alt="Goddess Kali Durga deity statue Tanjavur" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
-                </a>
-                <a href="https://www.instagram.com/saisimtales/p/DWWn34KEbmV/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4345345-800.jpg" data-full="assets/img/gallery_hd/4345345-1600.jpg" decoding="async" alt="Instagram post by saisimtales" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
+                <a href="https://www.instagram.com/saisimtales/p/DQ13yo_EhDW/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-2" data-source="Instagram">
+                    <img src="assets/img/insta/dq13yo-ehdw-800.jpg" data-full="assets/img/insta/dq13yo-ehdw.jpg" alt="Carved stone ceiling, Chennakeshava Temple, Belur" loading="lazy" decoding="async">
                     <div class="instagram-overlay-icon"><i class="fab fa-instagram"></i></div>
                 </a>
-                <a href="https://www.instagram.com/narassima_ms/p/DWnCz5pEvvYuxUbamITrWpW2kTuSEXiG9ueTeo0/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4345339-800.jpg" data-full="assets/img/gallery_hd/4345339-1600.jpg" decoding="async" alt="Instagram post by narassima_ms" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
+                <a href="https://www.pexels.com/photo/4314526/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314526/pexels-photo-4314526.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4314526/pexels-photo-4314526.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Red and white dahlia" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4343854/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-2" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4343854/pexels-photo-4343854.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4343854/pexels-photo-4343854.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Pink and yellow plumeria flowers" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.google.com/maps/contrib/116477131380312566240/photos" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-1" data-source="Google Maps">
+                    <img src="assets/img/maps/pondicherry-pool-night-800.jpg" data-full="assets/img/maps/pondicherry-pool-night.jpg" alt="Pool lit up at night, Puducherry" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-map-marker-alt"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4345325/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4345325/pexels-photo-4345325.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" data-full="https://images.pexels.com/photos/4345325/pexels-photo-4345325.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Red-earth path leading to the hills" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4354294/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-2" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4354294/pexels-photo-4354294.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4354294/pexels-photo-4354294.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Garden of mixed zinnias" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4342714/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4342714/pexels-photo-4342714.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4342714/pexels-photo-4342714.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Row of cricket bats" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4342748/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-2" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4342748/pexels-photo-4342748.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" data-full="https://images.pexels.com/photos/4342748/pexels-photo-4342748.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Adiyogi Shiva statue under a cloudy sky" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4345326/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4345326/pexels-photo-4345326.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4345326/pexels-photo-4345326.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Papaya leaf seen against the light" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.google.com/maps/contrib/116477131380312566240/photos" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Google Maps">
+                    <img src="assets/img/maps/hotel-sanjay-night-800.jpg" data-full="assets/img/maps/hotel-sanjay-night.jpg" alt="Roadside hotel lit up at night, Kaimara, Karnataka" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-map-marker-alt"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314474/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-2" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314474/pexels-photo-4314474.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4314474/pexels-photo-4314474.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Temple deities in bright dress" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4345340/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4345340/pexels-photo-4345340.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" data-full="https://images.pexels.com/photos/4345340/pexels-photo-4345340.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Golden sunset over still water" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4354356/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4354356/pexels-photo-4354356.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4354356/pexels-photo-4354356.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Pink impatiens flowers" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4343969/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4343969/pexels-photo-4343969.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4343969/pexels-photo-4343969.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Red 1930s vintage car" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.instagram.com/saisimtales/p/DWWn34KEbmV/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-1" data-source="Instagram">
+                    <img src="assets/img/insta/dwwn34kebmv-800.jpg" data-full="assets/img/insta/dwwn34kebmv.jpg" alt="I love Great Lakes sign on campus" loading="lazy" decoding="async">
                     <div class="instagram-overlay-icon"><i class="fab fa-instagram"></i></div>
                 </a>
-                <a href="https://www.instagram.com/narassima_ms/p/DP4D2B0EjPvtcuHmGSO9szGfOSNWKfGXXr5Ux00/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4345349-800.jpg" data-full="assets/img/gallery_hd/4345349-1600.jpg" decoding="async" alt="Instagram post by narassima_ms" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
+                <a href="https://www.pexels.com/photo/4342763/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4342763/pexels-photo-4342763.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" data-full="https://images.pexels.com/photos/4342763/pexels-photo-4342763.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Houseboat on green backwaters" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314498/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314498/pexels-photo-4314498.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4314498/pexels-photo-4314498.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Green paddy field" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4343850/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-2" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4343850/pexels-photo-4343850.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4343850/pexels-photo-4343850.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Painted temple gateway" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314501/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314501/pexels-photo-4314501.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" data-full="https://images.pexels.com/photos/4314501/pexels-photo-4314501.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Matrimandir, Auroville" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.google.com/maps/contrib/116477131380312566240/photos" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Google Maps">
+                    <img src="assets/img/maps/fruit-dessert-800.jpg" data-full="assets/img/maps/fruit-dessert.jpg" alt="Fruit salad with ice cream" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-map-marker-alt"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4345334/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4345334/pexels-photo-4345334.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" data-full="https://images.pexels.com/photos/4345334/pexels-photo-4345334.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Tiled roofs of Padmanabhapuram Palace" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314508/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314508/pexels-photo-4314508.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4314508/pexels-photo-4314508.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Red sunset over the sea" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4342685/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4342685/pexels-photo-4342685.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4342685/pexels-photo-4342685.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Chrome headlights of a vintage car" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.google.com/maps/contrib/116477131380312566240/photos" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-2" data-source="Google Maps">
+                    <img src="assets/img/maps/amrita-campus-800.jpg" data-full="assets/img/maps/amrita-campus.jpg" alt="Amrita campus and hills, Coimbatore" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-map-marker-alt"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4343996/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-2" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4343996/pexels-photo-4343996.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4343996/pexels-photo-4343996.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Pink hibiscus" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314536/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314536/pexels-photo-4314536.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4314536/pexels-photo-4314536.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Blue and green vintage car" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4345352/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4345352/pexels-photo-4345352.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4345352/pexels-photo-4345352.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Orange lantana beside a stone path" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314295/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314295/pexels-photo-4314295.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4314295/pexels-photo-4314295.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Temple deities with garlands" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314515/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314515/pexels-photo-4314515.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" data-full="https://images.pexels.com/photos/4314515/pexels-photo-4314515.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Beach with a rock sea wall" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.instagram.com/saisimtales/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-2" data-source="Instagram">
+                    <img src="assets/img/insta/dpo8s-5evl4.jpg" data-full="assets/img/insta/dpo8s-5evl4.jpg" alt="Coconut palms along a river" loading="lazy" decoding="async">
                     <div class="instagram-overlay-icon"><i class="fab fa-instagram"></i></div>
                 </a>
-                <a href="https://www.instagram.com/narassima_ms/p/DPotxnikifCKKFOGCKN5n6lAXlq9SYUevg5tsk0/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4345336-800.jpg" data-full="assets/img/gallery_hd/4345336-1600.jpg" decoding="async" alt="Instagram post by narassima_ms" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
+                <a href="https://www.instagram.com/saisimtales/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-2" data-source="Instagram">
+                    <img src="assets/img/insta/dbumn67kiol.jpg" data-full="assets/img/insta/dbumn67kiol.jpg" alt="Tall temple tower beside a tank" loading="lazy" decoding="async">
                     <div class="instagram-overlay-icon"><i class="fab fa-instagram"></i></div>
                 </a>
-                <a href="https://www.instagram.com/narassima_ms/p/DPRi0ApEoMk1wygdbewt3wjEFO7mqYEsIPjFA00/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4343850-800.jpg" data-full="assets/img/gallery_hd/4343850-1600.jpg" decoding="async" alt="Instagram post by narassima_ms" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
+                <a href="https://www.pexels.com/photo/4314561/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314561/pexels-photo-4314561.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4314561/pexels-photo-4314561.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Yellow toy car on the ground" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314529/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314529/pexels-photo-4314529.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4314529/pexels-photo-4314529.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Yellow flower close-up" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4342760/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4342760/pexels-photo-4342760.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" data-full="https://images.pexels.com/photos/4342760/pexels-photo-4342760.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Jaisalmer Fort" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4354366/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4354366/pexels-photo-4354366.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4354366/pexels-photo-4354366.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Pink geranium" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/6658866/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-2" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/6658866/pexels-photo-6658866.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" data-full="https://images.pexels.com/photos/6658866/pexels-photo-6658866.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Painting of goddess Durga on a lion" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4350533/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4350533/pexels-photo-4350533.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4350533/pexels-photo-4350533.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Desert rose in a pot" loading="lazy" decoding="async" style="object-position: center 25%;">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4343967/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4343967/pexels-photo-4343967.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4343967/pexels-photo-4343967.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Maroon and yellow vintage car" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4342684/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4342684/pexels-photo-4342684.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4342684/pexels-photo-4342684.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Green vintage car" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.google.com/maps/contrib/116477131380312566240/photos" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-1" data-source="Google Maps">
+                    <img src="assets/img/maps/se-cathedral-goa-800.jpg" data-full="assets/img/maps/se-cathedral-goa.jpg" alt="Se Cathedral, Old Goa" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-map-marker-alt"></i></div>
+                </a>
+                <a href="https://www.instagram.com/saisimtales/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-2" data-source="Instagram">
+                    <img src="assets/img/insta/dpl8a73eo8x.jpg" data-full="assets/img/insta/dpl8a73eo8x.jpg" alt="Small temple at sunset" loading="lazy" decoding="async">
                     <div class="instagram-overlay-icon"><i class="fab fa-instagram"></i></div>
                 </a>
-                <a href="https://www.instagram.com/narassima_ms/p/DOgkpsEEgklKU6OS5cVD11EGnavr3Fvpwx7DcE0/" target="_blank" class="gallery-item-card grid-span-1-1" style="border-radius: 0; overflow: hidden; display: block; border: 1px solid var(--primary-border, var(--border-color)); box-shadow: var(--shadow-sm); position: relative; transition: var(--transition);">
-                    <img src="assets/img/gallery_hd/4342579-800.jpg" data-full="assets/img/gallery_hd/4342579-1600.jpg" decoding="async" alt="Instagram post by narassima_ms" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; display: block;">
+                <a href="https://www.pexels.com/photo/4345323/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-2" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4345323/pexels-photo-4345323.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4345323/pexels-photo-4345323.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Coconut palm on a beach" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314261/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314261/pexels-photo-4314261.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" data-full="https://images.pexels.com/photos/4314261/pexels-photo-4314261.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Fountain statue ringed with flower pots" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/6658865/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/6658865/pexels-photo-6658865.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/6658865/pexels-photo-6658865.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Painting of Narasimha" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4343995/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4343995/pexels-photo-4343995.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4343995/pexels-photo-4343995.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Sunglasses at sunset" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314266/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314266/pexels-photo-4314266.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4314266/pexels-photo-4314266.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Sun through coloured leaves" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.google.com/maps/contrib/116477131380312566240/photos" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-2" data-source="Google Maps">
+                    <img src="assets/img/maps/arunachaleswarar-temple-800.jpg" data-full="assets/img/maps/arunachaleswarar-temple.jpg" alt="Arunachaleswarar Temple, Tiruvannamalai" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-map-marker-alt"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314324/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-2" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314324/pexels-photo-4314324.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" data-full="https://images.pexels.com/photos/4314324/pexels-photo-4314324.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Birds around the Prag Mahal clock tower, Bhuj" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.instagram.com/saisimtales/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-2" data-source="Instagram">
+                    <img src="assets/img/insta/dp4d2b0ejpv.jpg" data-full="assets/img/insta/dp4d2b0ejpv.jpg" alt="Nandi statue in a temple garden" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fab fa-instagram"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314531/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314531/pexels-photo-4314531.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4314531/pexels-photo-4314531.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="White, green and red vintage car" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314349/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314349/pexels-photo-4314349.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4314349/pexels-photo-4314349.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="White temple tower under a blue sky" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4342579/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-2" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4342579/pexels-photo-4342579.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4342579/pexels-photo-4342579.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Vines over a garden trellis" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4345336/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4345336/pexels-photo-4345336.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" data-full="https://images.pexels.com/photos/4345336/pexels-photo-4345336.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Amrita campus under heavy clouds" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314497/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314497/pexels-photo-4314497.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4314497/pexels-photo-4314497.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Temple tower at midday" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.google.com/maps/contrib/116477131380312566240/photos" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-2" data-source="Google Maps">
+                    <img src="assets/img/maps/great-lakes-statue-800.jpg" data-full="assets/img/maps/great-lakes-statue.jpg" alt="Statue at Great Lakes Institute of Management, Chennai" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-map-marker-alt"></i></div>
+                </a>
+                <a href="https://www.instagram.com/saisimtales/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-2" data-source="Instagram">
+                    <img src="assets/img/insta/dpotxnikifc.jpg" data-full="assets/img/insta/dpotxnikifc.jpg" alt="Temple tower seen past a carved stone wall" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fab fa-instagram"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314307/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314307/pexels-photo-4314307.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" data-full="https://images.pexels.com/photos/4314307/pexels-photo-4314307.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Jaisalmer seen through a fort window" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.instagram.com/saisimtales/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-2" data-source="Instagram">
+                    <img src="assets/img/insta/dpgumiserte.jpg" data-full="assets/img/insta/dpgumiserte.jpg" alt="Temple tower under a cloudy sky" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fab fa-instagram"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314338/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314338/pexels-photo-4314338.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4314338/pexels-photo-4314338.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Hilltop Murugan temple in the mist" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4345349/" target="_blank" rel="noopener" class="gallery-item-card grid-span-2-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4345349/pexels-photo-4345349.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" data-full="https://images.pexels.com/photos/4345349/pexels-photo-4345349.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Courtyard of Padmanabhapuram Palace" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314305/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-2" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314305/pexels-photo-4314305.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4314305/pexels-photo-4314305.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Indian flag over a memorial wall" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314509/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314509/pexels-photo-4314509.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4314509/pexels-photo-4314509.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Green hillside under cloud" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4314483/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4314483/pexels-photo-4314483.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4314483/pexels-photo-4314483.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Quiet beach and headland" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4343843/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4343843/pexels-photo-4343843.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4343843/pexels-photo-4343843.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Tree-shaded campus lawn" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4354293/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4354293/pexels-photo-4354293.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4354293/pexels-photo-4354293.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Adiyogi statue in silhouette" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.instagram.com/saisimtales/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Instagram">
+                    <img src="assets/img/insta/dcsylhnetyt.jpg" data-full="assets/img/insta/dcsylhnetyt.jpg" alt="Close-up of onion slices" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fab fa-instagram"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/4345345/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/4345345/pexels-photo-4345345.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/4345345/pexels-photo-4345345.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Campus building from below" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.instagram.com/saisimtales/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Instagram">
+                    <img src="assets/img/insta/dpri0apeomk.jpg" data-full="assets/img/insta/dpri0apeomk.jpg" alt="Campfire at night" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fab fa-instagram"></i></div>
+                </a>
+                <a href="https://www.pexels.com/photo/6658825/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Pexels">
+                    <img src="https://images.pexels.com/photos/6658825/pexels-photo-6658825.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" data-full="https://images.pexels.com/photos/6658825/pexels-photo-6658825.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Burning camphor on a plate" loading="lazy" decoding="async">
+                    <div class="instagram-overlay-icon"><i class="fas fa-camera"></i></div>
+                </a>
+                <a href="https://www.instagram.com/saisimtales/" target="_blank" rel="noopener" class="gallery-item-card grid-span-1-1" data-source="Instagram">
+                    <img src="assets/img/insta/drxaxdgkmdb.jpg" data-full="assets/img/insta/drxaxdgkmdb.jpg" alt="Camera tripods beside a sofa" loading="lazy" decoding="async">
                     <div class="instagram-overlay-icon"><i class="fab fa-instagram"></i></div>
                 </a>
             </div>
@@ -2221,7 +2547,7 @@
         <div id="image-lightbox" class="lightbox-modal">
             <span class="lightbox-close">&times;</span>
             <img class="lightbox-content" id="lightbox-img">
-            <a id="lightbox-download" class="lightbox-download-btn" download><i class="fas fa-download"></i> Download</a>
+            <a id="lightbox-download" class="lightbox-download-btn" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> <span>View source</span></a>
         </div>
 
     </main>
@@ -2262,7 +2588,7 @@
         </div>
     </div>
 
-    <script src="js/data.js?v=2.4.7"></script>
-    <script src="js/script.js?v=2.5.7"></script>
+    <script src="js/data.js?v=2.5.1"></script>
+    <script src="js/script.js?v=2.6.8"></script>
 </body>
 </html>

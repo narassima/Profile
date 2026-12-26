@@ -333,6 +333,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <h4>${outline.course}</h4>
                     ${descHtml}
                     <ul class="course-topics-list">${topicsHtml}</ul>
+                    ${outline.learn ? `<a class="learn-link" href="learn/index.html#/${outline.learn}">Open the interactive abstracts</a>` : ''}
                 </div>`;
         });
     }
@@ -427,16 +428,41 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // ── Render Testimonials ──────────────────────────────────────
-    const testimonialsContainer = document.getElementById('testimonials-container');
-    if (testimonialsContainer && portfolioData.testimonials) {
-        portfolioData.testimonials.forEach(test => {
-            testimonialsContainer.innerHTML += `
+    // ── Render Testimonials: filter by area ──
+    const quoteBox = document.getElementById('testimonials-container');
+    const quoteFilter = document.getElementById('testimonials-filter');
+    if (quoteBox && quoteFilter && portfolioData.testimonials) {
+        const areas = [['all', 'All'], ['ops', 'Operations & Supply Chain'], ['sim', 'Simulation & Optimisation'], ['ai', 'AI & Analytics'],
+            ['excel', 'Excel, Python & Quants'], ['think', 'Problem Solving'], ['mentor', 'Mentoring']];
+        const inArea = id => portfolioData.testimonials.filter(q => id === 'all' || q.area === id);
+        const pickArea = (id) => {
+            quoteFilter.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.area === id)));
+            quoteBox.innerHTML = `<div class="testimonials-grid">${inArea(id).map(q => `
                 <div class="testimonial-card">
-                    <p class="testimonial-text">"${test.text}"</p>
-                    <span class="testimonial-author">— ${test.author}</span>
-                </div>`;
+                    <p class="testimonial-text">“${q.text}”</p>
+                    <span class="testimonial-author">— ${q.author.replace(/(\d{4})-(\d{2})/g, '$1\u2011$2')}</span>
+                </div>`).join('')}</div>`;
+        };
+        quoteFilter.innerHTML = areas.filter(([id]) => inArea(id).length)
+            .map(([id, name]) => `<button type="button" data-area="${id}">${name} (${inArea(id).length})</button>`).join('');
+        quoteFilter.addEventListener('click', e => { const b = e.target.closest('button'); if (b) pickArea(b.dataset.area); });
+        pickArea('all');
+    }
+
+    // ── Render Teaching Resources (interactive topic abstracts) ──
+    const learnTiles = document.getElementById('learn-tiles');
+    if (learnTiles && portfolioData.learning) {
+        const { topics, courses } = portfolioData.learning;
+        ['learn-count', 'home-learn-count'].forEach(id => {
+            const el = document.getElementById(id);
+            if (el) el.textContent = `${topics} topics across ${courses.length} courses.`;
         });
+        learnTiles.innerHTML = courses.map(c => `
+            <a class="learn-tile" href="learn/index.html#/${c.id}">
+                <strong>${c.name}</strong>
+                <span>${c.blurb}</span>
+                <em>${c.topics} topics</em>
+            </a>`).join('');
     }
 
     // ── Render Projects Mentored (with Search) ───────────────────
@@ -825,9 +851,12 @@ document.addEventListener('DOMContentLoaded', () => {
                 modal.style.display = 'block';
                 const full = this.dataset.full || this.currentSrc || this.src; // 1600px copy for the enlarged view
                 modalImg.src = full;
-                downloadBtn.href = full;
-                downloadBtn.setAttribute('download', full.substring(full.lastIndexOf('/') + 1));
+                modalImg.alt = this.alt;
+                const card = this.closest('a');
+                downloadBtn.href = card ? card.href : full;
+                downloadBtn.querySelector('span').textContent = card && card.dataset.source ? `View on ${card.dataset.source}` : 'Open photo';
             });
+            img.addEventListener('error', () => { const card = img.closest('.gallery-item-card'); if (card) card.remove(); }); // no empty tiles
         });
         closeBtn.addEventListener('click', () => { modal.style.display = 'none'; });
         modal.addEventListener('click', (e) => { if (e.target === modal) modal.style.display = 'none'; });
@@ -964,6 +993,59 @@ document.addEventListener('DOMContentLoaded', () => {
     initSegmented('.collab-tabs', '.collab-tab-btn', b => b.dataset.panel
         ? document.getElementById(b.dataset.panel)
         : document.getElementById(b.id === 'btn-collab-names' ? 'collab-tab-names' : 'collab-tab-institutions'));
+
+    // ── Instagram reels play in a window on the page; without script the cover is a plain link ──
+    document.querySelectorAll('.reel-cover[data-reel]').forEach(cover => cover.addEventListener('click', e => {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || typeof HTMLDialogElement === 'undefined') return;
+        e.preventDefault();
+        const title = cover.closest('.reel-row, .reel-grid > .reel').querySelector('h4').textContent;
+        const box = document.createElement('dialog');
+        box.className = 'reel-dialog';
+        box.setAttribute('aria-label', title);
+        box.innerHTML = `<div class="reel-dialog-bar"><span>${title}</span><button type="button">Close</button></div>
+            <div class="reel-frame" style="background-image:url('${cover.querySelector('img').src}')"><span role="status">Loading from Instagram</span><iframe src="https://www.instagram.com/reel/${cover.dataset.reel}/embed/" title="${title}, Instagram video" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe></div>
+            <p><a href="${cover.href}" target="_blank" rel="noopener">Open on Instagram</a></p>`;
+        // Instagram reports its height once the player is drawn; show the cover until then (10 s at most)
+        const frame = box.querySelector('iframe');
+        const onMessage = ev => {
+            if (ev.origin !== 'https://www.instagram.com' || ev.source !== frame.contentWindow) return;
+            let msg = null;
+            try { msg = typeof ev.data === 'string' ? JSON.parse(ev.data) : ev.data; } catch (err) { return; }
+            const height = msg && msg.type === 'MEASURE' && msg.details ? Number(msg.details.height) : 0;
+            if (height > 100 && height < 2000) {
+                frame.parentElement.style.height = `min(${Math.ceil(height)}px, 100vh - 130px)`;
+                box.classList.add('ready');
+                setTimeout(() => box.classList.add('painted'), 2500);
+            }
+        };
+        window.addEventListener('message', onMessage);
+        const giveUp = setTimeout(() => box.classList.add('ready', 'painted'), 10000);
+        box.addEventListener('click', ev => { if (ev.target === box || ev.target.closest('button')) box.close(); });
+        box.addEventListener('close', () => { clearTimeout(giveUp); window.removeEventListener('message', onMessage); box.remove(); cover.focus({ preventScroll: true }); });
+        document.body.append(box);
+        box.showModal();
+    }));
+
+    // ── The name in the header opens the Home tab ──
+    const navLogo = document.querySelector('.nav-logo');
+    if (navLogo) navLogo.addEventListener('click', e => {
+        if (e.ctrlKey || e.metaKey || e.shiftKey) return; // let the browser open a new tab or window
+        e.preventDefault();
+        activateTab('home');
+        // drop ?tab=... so that a refresh stays on Home
+        if (window.location.search || window.location.hash) window.history.replaceState(null, '', window.location.pathname);
+    });
+
+    // ── Open a tab from the address: ?tab=teaching&panel=teaching-learn-panel ──
+    const urlParams = new URLSearchParams(window.location.search);
+    const wantedTab = urlParams.get('tab');
+    if (wantedTab && [...sections].some(sec => sec.id === wantedTab)) {
+        activateTab(wantedTab);
+        const wantedPanel = [...document.querySelectorAll('.sub-tab-btn')].find(b => b.dataset.panel === urlParams.get('panel'));
+        if (wantedPanel) wantedPanel.click();
+        const wantedSpot = document.getElementById(urlParams.get('at') || '');
+        if (wantedSpot) window.addEventListener('load', () => setTimeout(() => wantedSpot.scrollIntoView({ block: 'start' }), 150));
+    }
 
     // ── Home Career Roadmap rows act as buttons → Experience tab ──
     document.querySelectorAll('.mini-timeline-item').forEach(row => {
