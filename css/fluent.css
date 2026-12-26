@@ -1638,7 +1638,7 @@ body.theme-editorial.theme-fluent {
 .theme-fluent.theme-editorial .teaching-grid > .glass-card { margin: 0; min-width: 0; }
 .theme-fluent.theme-editorial .course-topics-container { display: block; columns: 380px; column-gap: 1rem; }
 .theme-fluent.theme-editorial .course-topic-card { break-inside: avoid; margin: 0 0 1rem; }
-.learn-tiles { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.learn-tiles { grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); }
 .theme-fluent.theme-editorial #projects-container { columns: 520px; column-gap: 1.25rem; }
 .theme-fluent.theme-editorial #projects-container > .glass-card { break-inside: avoid; margin: 0 0 1.25rem !important; }
 

@@ -8,7 +8,7 @@ const loop = (c, y) => { const back = 100 * c / 100, use = back * y / 100; retur
 const refill = (m, w, r) => m * (1 - r / 100) + w / 100;
 const SU = [['Alpha', 'cheap, coal power', [9, 3, 5]], ['Beta', 'average on all', [7, 6, 7]], ['Gamma', 'costly, clean', [4, 9, 8]]];
 const score = w => { const t = sum(w) || 1; return SU.map(s => sum(s[2].map((v, i) => v * w[i])) / t); };
-const SC = [['Oven gas', 20, 1], ['Own delivery van', 10, 1], ['Electricity', 30, 2], ['Flour, butter, sugar', 110, 3], ['Hired delivery', 15, 3], ['Packaging', 12, 3], ['Staff travel', 3, 3]];
+const SC = [['Oven gas', 20, 1], ['Own delivery van', 10, 1], ['Electricity', 30, 2], ['Flour and butter', 110, 3], ['Hired delivery', 15, 3], ['Packaging', 12, 3], ['Staff travel', 3, 3]];
 const MC = [['LED lights', -4000, 40], ['Boiler tuning', -2500, 60], ['Return loads', -1500, 50], ['Solar roof', -800, 120], ['Electric vans', 2500, 80], ['Biomass boiler', 4000, 100]];
 const macc = t => { let left = t, c = 0; const u = MC.map(([, p, q]) => { const x = Math.min(q, left); left -= x; c += x * p; return x; }); return { u, c }; };
 const truck = f => (.65 + .35 * f / 100) / (20 * f / 100) * 1000;

@@ -1223,7 +1223,17 @@ const portfolioData = {
                 "area": "ops"
         },
         {
+                "text": "Narassima sir’s patience to clearly make us understand the concepts, no matter how many times we ask him to repeat.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
                 "text": "I absolutely loved the enthusiasm and the energy with which Dr. Narassima taught us in the class. His concept clarity and ability to convey his thoughts is exemplary. I am looking forward to learn many more courses from him in future.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "The course was very much needed and it was interesting to work on this course. The teaching quality was really good. All the doubts were immediately solved and the pace was good enough for everyone to understand everything.",
                 "author": "Quants in Excel, PGDM 2023-25",
                 "area": "excel"
         },
@@ -1233,9 +1243,24 @@ const portfolioData = {
                 "area": "sim"
         },
         {
+                "text": "Faculty gave detailed instructions and was very clear on explaining the concepts. It assisted in developing skills and improving my knowledge in the domain.",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
+        },
+        {
                 "text": "Best Prof ever with empathy for students and practical teaching methodology.",
                 "author": "Operations Simulation, PGDM 2024-26",
                 "area": "sim"
+        },
+        {
+                "text": "At every stage he guided very well, not [only] related to study but related to placement as well.",
+                "author": "Student Mentoring Programme, PGPM 2024-25",
+                "area": "mentor"
+        },
+        {
+                "text": "Narassima sir is super supportive even outside the class. He is always ready and available to make someone’s doubt clear. [...]",
+                "author": "Excel, PGDM 2022-24",
+                "area": "excel"
         },
         {
                 "text": "Very helpful and knowledgeable professor. Clears our doubts on the spot.",
@@ -1243,9 +1268,19 @@ const portfolioData = {
                 "area": "sim"
         },
         {
+                "text": "Mr. Narassima is a polite and benevolent person is what I got the impression. He’s very patient with the students and is very knowledgeable. I’d love to seek his guidance in the respective courses, which he takes.",
+                "author": "Excel, PGPM 2024-25",
+                "area": "excel"
+        },
+        {
                 "text": "Narassima sir’s teaching style is the best.",
                 "author": "Enterprise Resource Planning, PGDM 2025-27",
                 "area": "ops"
+        },
+        {
+                "text": "Interaction with the villages, getting to know the real on-ground situation, makes the entire session something you can never forget. Understanding the real crisis and dangers they face, their problem with water, lack of good education, made me look at things differently.",
+                "author": "Karma Yoga (team-taught), PGDM 2026-28",
+                "area": "mentor"
         },
         {
                 "text": "Highly appreciated the patience and diligence with which the lessons were imparted. The desire to walk up to every person to help them out was laudable. [...]",
@@ -1253,9 +1288,19 @@ const portfolioData = {
                 "area": "excel"
         },
         {
+                "text": "The way of teaching and the connection built with the students.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
                 "text": "Having this course as case based and on the basis of simulation was really good.",
                 "author": "Sustainable Practices in Supply Chain, PGDM 2023-25",
                 "area": "ops"
+        },
+        {
+                "text": "The course was great and respected Mr. Narassima did an excellent job in delivering the course and helping us along the way. He was quite resourceful and helping and resolved every query and kept the course moving at a reasonable pace considering every student in the class.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
         },
         {
                 "text": "Took the class all together, made sure that each and everyone is understanding the concept and not getting stuck somewhere. Very communicative and an empathetic mentor. Sir is very approachable and friendly.",
@@ -1263,9 +1308,19 @@ const portfolioData = {
                 "area": "excel"
         },
         {
+                "text": "Sir gave detailed explanation of how to build agents with Antigravity, which is useful for career.",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
+        },
+        {
                 "text": "Confined, precise and clear scope of learning, without overloading with loads of information.",
                 "author": "Logistics and Distribution Management, PGDM 2024-26",
                 "area": "ops"
+        },
+        {
+                "text": "It was amazing working. I got a lot of insights about data storytelling and AI prompts.",
+                "author": "Art & Science of Data Storytelling (with AI), Online PGDM, 2025",
+                "area": "ai"
         },
         {
                 "text": "I thoroughly enjoyed the analytics session. It was insightful, well-structured, and engaging from start to finish.",
@@ -1273,13 +1328,33 @@ const portfolioData = {
                 "area": "ai"
         },
         {
+                "text": "God of logistics and distribution management. He is so friendly.",
+                "author": "Logistics and Distribution Management, PGDM 2024-26",
+                "area": "ops"
+        },
+        {
                 "text": "Very helpful, explained well and gained good knowledge.",
                 "author": "Competitive Problem Solving and Abstract Thinking, PGDM 2024-26",
                 "area": "think"
         },
         {
+                "text": "You are very good professor and kind to students. [...] It was lively to be in your class, sir.",
+                "author": "Operations Simulation, PGDM 2023-25",
+                "area": "sim"
+        },
+        {
+                "text": "Great faculty, clears doubts always, very patient. [...]",
+                "author": "Optimization Business Model, PGDM 2024-26",
+                "area": "sim"
+        },
+        {
                 "text": "Sir teaches with a lot of patience and gives real life examples that makes the subject more understandable. [...]",
                 "author": "Logistics and Distribution Management, PGDM 2023-25",
+                "area": "ops"
+        },
+        {
+                "text": "Narassima sir made the course easier and enjoyable.",
+                "author": "Production and Operations Management, PGDM 2025-27",
                 "area": "ops"
         },
         {
@@ -1288,8 +1363,18 @@ const portfolioData = {
                 "area": "sim"
         },
         {
+                "text": "[...] Sir has good command and conceptual clarity in Python. Please provide some extra classes.",
+                "author": "Python, PGDM 2022-24",
+                "area": "excel"
+        },
+        {
                 "text": "Narassima sir is an excellent teacher. But we need more classes for Python. Can the program office arrange SQL and Power BI classes with sir? That shall be great. Sir is very helpful.",
                 "author": "Python, PGDM 2022-24",
+                "area": "excel"
+        },
+        {
+                "text": "He is such a gentleman. He had a very good knowledge on all aspects of the course. And also he is friendly in nature, that really helps all the students to interact with the class and helps all of us to connect more in earlier stage.",
+                "author": "Quants in Excel, PGDM 2023-25",
                 "area": "excel"
         },
         {
@@ -1298,9 +1383,19 @@ const portfolioData = {
                 "area": "ops"
         },
         {
+                "text": "I got to learn skills like hardworking and passion for study from my mentor.",
+                "author": "Student Mentoring Programme, PGPM 2024-25",
+                "area": "mentor"
+        },
+        {
                 "text": "Excellent class, very informative and useful. Clear and good explanation. Effective guidance, quick and responsive to solve the doubts, and an active person and friendly professor.",
                 "author": "Excel Boot Camp, PGPM Flex 2022-24",
                 "area": "excel"
+        },
+        {
+                "text": "Very useful examples and case studies in class! It’s helpful.",
+                "author": "Technology Consulting, PGPM 2025-26",
+                "area": "think"
         },
         {
                 "text": "My mentor helped me in each and every aspect about my career.",
@@ -1308,9 +1403,19 @@ const portfolioData = {
                 "area": "mentor"
         },
         {
+                "text": "Well taught. Proper pacing and course content.",
+                "author": "Unstructured Problem Solving and Management Consulting, PGPM 2024-25",
+                "area": "think"
+        },
+        {
                 "text": "Sir teaches really, really well.",
                 "author": "Optimization Business Model, PGDM 2024-26",
                 "area": "sim"
+        },
+        {
+                "text": "Application building classes could constitute as a full workshop [...], the faculty has the domain knowledge and is amazing. [...]",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
         },
         {
                 "text": "Just the best faculty. Best person. Most supportive faculty.",
@@ -1318,13 +1423,48 @@ const portfolioData = {
                 "area": "ops"
         },
         {
+                "text": "Narassima sir was excellent in explaining all concepts and clearing doubts.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "The lectures conducted by Prof. Narassima were interactive, engaging, and easy to understand.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
                 "text": "Very concise, and Narassima Sir cleared all the essential concepts within 3 hours. He also spent 1 class entirely on theory and another entirely on hands-on, which was great. Also great 1 on 1 doubt and issue clearing during the hands-on.",
                 "author": "Application Building using AI, PGDM 2025-27",
                 "area": "ai"
         },
         {
+                "text": "The course was helpful as it helped us understand MS Excel right from scratch. It provided us with an understanding of the various functions and formulas that can be used to complete our work more efficiently.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "Narassima sir’s lectures were engaging and interesting.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "[...] Sir is very friendly. He repeats things as many times as asked. Overall great experience learning with him.",
+                "author": "Excel, PGDM 2022-24",
+                "area": "excel"
+        },
+        {
                 "text": "Sessions are very interactive and in depth on algebra. The faculty is really nice and supportive. He clarifies all the doubts whenever asked. Explains everything clearly.",
                 "author": "Quants - Linear Algebra, PGDM 2022-24",
+                "area": "excel"
+        },
+        {
+                "text": "Nothing to improve about this course, this course was perfect as it is.",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
+        },
+        {
+                "text": "The session was conducted at a good pace wherein we could understand what is being taught while trying out what was being told. Doubts were also almost immediately covered.",
+                "author": "Excel, PGPM 2024-25",
                 "area": "excel"
         },
         {
@@ -1333,9 +1473,34 @@ const portfolioData = {
                 "area": "ops"
         },
         {
+                "text": "Teaching method is really good and effective. Teacher gives focus to each of the students and answers their queries effectively.",
+                "author": "Excel, PGPM 2024-25",
+                "area": "excel"
+        },
+        {
+                "text": "Thoroughly enjoyed interacting with the people of the town, had an opportunity to help while they helped us understand the deeper culture and roots as well.",
+                "author": "Karma Yoga (team-taught), PGDM 2026-28",
+                "area": "mentor"
+        },
+        {
+                "text": "He cleared all the doubts which the classmates had. He was very attentive to all the students’ needs. He helped me a lot in clearing my doubts.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
                 "text": "Professor Narassima is the best at teaching the subject.",
                 "author": "Optimisation Techniques for Decision Making, Online PGDM, 2025",
                 "area": "sim"
+        },
+        {
+                "text": "Taught me how to build confidence. Helped manage unexpected outcomes.",
+                "author": "Student Mentoring Programme, PGPM 2024-25",
+                "area": "mentor"
+        },
+        {
+                "text": "Narassima sir’s method of teaching is fantastic.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
         },
         {
                 "text": "Narassima sir is the best professor a student could get. He explained everything very patiently and clarified even the silliest of doubts without any hesitation.",
@@ -1343,9 +1508,34 @@ const portfolioData = {
                 "area": "ops"
         },
         {
+                "text": "The way of teaching and communicating with students is really good. He personally helped everyone in clearing their doubts.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "Good teacher, make him permanent AI faculty.",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
+        },
+        {
                 "text": "Learned a lot about using AI for storytelling and prompt engineering. Prof. Narassima gave a lot of insights, which are helpful.",
                 "author": "Art & Science of Data Storytelling (with AI), Online PGDM, 2025",
                 "area": "ai"
+        },
+        {
+                "text": "It was a great session where practical knowledge was shared and well hands-on practice was given.",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
+        },
+        {
+                "text": "Great faculty! Really liked his teaching style.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "The session was informative on various aspects of supply chain management issues that arise in different companies.",
+                "author": "Competitive Problem Solving and Abstract Thinking, PGDM 2024-26",
+                "area": "think"
         },
         {
                 "text": "Though the course is challenging, Sir is very welcoming towards any doubts arising in the course. He has in-depth knowledge and is helpful in assisting for the same.",
@@ -1353,9 +1543,29 @@ const portfolioData = {
                 "area": "ops"
         },
         {
+                "text": "It’s really a pleasure for me as a student to get a chance to learn something under the guidance of him. He is so much helpful and friendly in nature.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "Very engaging session and each topic was covered in depth. The session was good. Simpler and practical learning was given. [...]",
+                "author": "Excel Boot Camp, PGPM Flex 2022-24",
+                "area": "excel"
+        },
+        {
                 "text": "The teaching method is very effective, and he is very approachable. He is very understanding and patient with students. The quality of his teaching is very nice.",
                 "author": "Excel, PGPM 2024-25",
                 "area": "excel"
+        },
+        {
+                "text": "Teacher explained all the concepts very well. Excellent work. Got a lot to learn. An amazing experience in the classroom sessions. [...]",
+                "author": "Excel, PGDM 2022-24",
+                "area": "excel"
+        },
+        {
+                "text": "The most amazing experience in my entire MBA journey was being a part of Karma Yoga Committee.",
+                "author": "Karma Yoga (team-taught), PGDM 2026-28",
+                "area": "mentor"
         },
         {
                 "text": "The course was very effective and helped us learn a new tool.",
@@ -1363,8 +1573,18 @@ const portfolioData = {
                 "area": "sim"
         },
         {
+                "text": "He explained our doubts clearly and was happy to assist us on the same doubt for multiple times.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
                 "text": "Faculty pays lots of [attention] to individual students and explains concepts in a simple understandable way.",
                 "author": "Sustainable Practices in Supply Chain, PGDM 2023-25",
+                "area": "ops"
+        },
+        {
+                "text": "The classes were very interactive and concepts were clear.",
+                "author": "Production and Operations Management, PGDM 2025-27",
                 "area": "ops"
         },
         {
@@ -1373,9 +1593,24 @@ const portfolioData = {
                 "area": "excel"
         },
         {
+                "text": "I had an amazing experience, sir was helpful throughout the session and I am able to grab the knowledge shared.",
+                "author": "Excel, PGPM 2024-25",
+                "area": "excel"
+        },
+        {
+                "text": "Teaching was excellent. All the questions were answered and the session was very interactive.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
                 "text": "Everything that we studied in class will be effective in our careers going forward.",
                 "author": "Logistics and Distribution Management, PGDM 2024-26",
                 "area": "ops"
+        },
+        {
+                "text": "I would be very interested in an extended version of this course.",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
         },
         {
                 "text": "The faculty explained the use and significance of the tools very well along with the applications in real life. It was made easy to understand with each step that followed.",
@@ -1383,9 +1618,24 @@ const portfolioData = {
                 "area": "ai"
         },
         {
+                "text": "The information was crisp and useful.",
+                "author": "Art & Science of Data Storytelling (with AI), Online PGDM, 2025",
+                "area": "ai"
+        },
+        {
+                "text": "Great course for an elective, should be added to operations specialization too, if possible.",
+                "author": "Business Process Simulation, PGPM 2025-26",
+                "area": "sim"
+        },
+        {
                 "text": "His teaching methodology is the most valuable aspect of the course.",
                 "author": "Operations Simulation, PGDM 2024-26",
                 "area": "sim"
+        },
+        {
+                "text": "Prof. Narassima played an active role and ensured that the flow during the course was smooth and without miscommunication.",
+                "author": "Cost Control & Strategic Profitability (as junior faculty), PGPM 2022-23",
+                "area": "ops"
         },
         {
                 "text": "The CPSAT session was highly engaging, offering a range of challenging problems that promoted deep critical thinking and abstract problem-solving. The instructor explained concepts clearly, and the pace was appropriate, allowing us to grasp the material without feeling rushed. [...] Overall, the session was insightful and provided valuable skills for tackling complex problems.",
@@ -1393,7 +1643,22 @@ const portfolioData = {
                 "area": "think"
         },
         {
+                "text": "Faculty is very helpful in resolving the doubts.",
+                "author": "Enterprise Resource Planning, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
                 "text": "Faculty is knowledgeable about the subject, and helps solve doubts and queries.",
+                "author": "Logistics and Distribution Management, PGDM 2023-25",
+                "area": "ops"
+        },
+        {
+                "text": "The course helped connect with the local communities and understand local cultures.",
+                "author": "Karma Yoga (team-taught), PGPM 2025-26",
+                "area": "mentor"
+        },
+        {
+                "text": "Good learning sessions were conducted with proper quizzes.",
                 "author": "Logistics and Distribution Management, PGDM 2023-25",
                 "area": "ops"
         },
@@ -1403,9 +1668,24 @@ const portfolioData = {
                 "area": "excel"
         },
         {
+                "text": "The course was well paced and effective in terms of learning.",
+                "author": "Operations Simulation, PGDM 2023-25",
+                "area": "sim"
+        },
+        {
                 "text": "Has good knowledge of the subject and helps students with a lot of useful content.",
                 "author": "Sustainable Operations, PGPM Flex 2021-23",
                 "area": "ops"
+        },
+        {
+                "text": "All the concepts were taught very nicely!",
+                "author": "Operations Simulation, PGDM 2024-26",
+                "area": "sim"
+        },
+        {
+                "text": "Both the faculty and the junior faculty have been supportive to help us understand the valuable concepts of optimization models.",
+                "author": "Optimization Models (as junior faculty), PGPM 2023-24",
+                "area": "sim"
         },
         {
                 "text": "Very good. Sir is very patient and makes sure we understand the classes.",
@@ -1413,8 +1693,18 @@ const portfolioData = {
                 "area": "sim"
         },
         {
+                "text": "The concepts were explained very well by Sir and in a very good manner.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
                 "text": "Dr. Narassima was great in teaching both Python and Excel, where he was really calm and helped each student to overcome the doubts.",
                 "author": "Excel, PGPM 2024-25",
+                "area": "excel"
+        },
+        {
+                "text": "[...] Narassima Sir was very approachable and kind. His teaching methods were good.",
+                "author": "Quants - Linear Algebra, PGDM 2022-24",
                 "area": "excel"
         },
         {
@@ -1423,9 +1713,24 @@ const portfolioData = {
                 "area": "ai"
         },
         {
+                "text": "The sessions are perfectly paced and proper time is invested for doubt solving.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "Fortunately I got very helping mentor.",
+                "author": "Student Mentoring Programme, PGPM 2024-25",
+                "area": "mentor"
+        },
+        {
                 "text": "The sessions were great. Sir was kind enough to repeat things many times just to make us understand. We understood a lot of things and as a whole it was a great session.",
                 "author": "Quants in Excel, PGDM 2023-25",
                 "area": "excel"
+        },
+        {
+                "text": "Very supportive faculty. Always provides adequate time for submissions [...]. Loved all 3 courses.",
+                "author": "Sustainable Practices in Supply Chain, PGDM 2023-25",
+                "area": "ops"
         },
         {
                 "text": "Continuous support and learning given by the professor.",
@@ -1433,12 +1738,32 @@ const portfolioData = {
                 "area": "ops"
         },
         {
+                "text": "Good way of teaching. Rich content.",
+                "author": "Technology Consulting, PGPM 2025-26",
+                "area": "think"
+        },
+        {
+                "text": "Classes were great, with very detailed learning experience.",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
+        },
+        {
                 "text": "Good professor who puts extra efforts in teaching every student.",
                 "author": "Optimization Business Model, PGDM 2024-26",
                 "area": "sim"
         },
         {
+                "text": "The professor was good and helpful. He helped every student having problem to solve it at that moment. Overall it was an effective session which helped us to learn a lot.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
                 "text": "He explained well and cleared all doubts while also making the learning fun without compromising the quality.",
+                "author": "Excel, PGPM 2024-25",
+                "area": "excel"
+        },
+        {
+                "text": "Dr. Narassima showcased good amount of understanding of the subject matter, had an overall interactive session and helped everyone in clearing doubts.",
                 "author": "Excel, PGPM 2024-25",
                 "area": "excel"
         },
@@ -1448,13 +1773,38 @@ const portfolioData = {
                 "area": "ai"
         },
         {
+                "text": "Yes, the course was very informative and added great learning to my experience.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "The sessions were on point and helped very much in learning Excel, and at the same time Mr. Narassima taught us at a moderate speed so that everyone can catch up.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
                 "text": "The professor gave us a good heads-up for pre-read sessions, which allowed us to focus and get a good understanding of the materials provided. He always explained concepts with clarity and gave time to each question any student had.",
                 "author": "Production and Operations Management, PGDM 2025-27",
                 "area": "ops"
         },
         {
+                "text": "Learned a lot of currently needed skills and knowledge.",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
+        },
+        {
                 "text": "Narassima sir was really well prepared for all the class. He gives personalized attention to everyone who needs help. [...] He made Excel look easier.",
                 "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "Great session. Gained a lot of insights.",
+                "author": "Competitive Problem Solving and Abstract Thinking, PGDM 2024-26",
+                "area": "think"
+        },
+        {
+                "text": "Was a very informative session on Excel. Was able to learn new formulas. Sir is very good, has immense knowledge.",
+                "author": "Excel Boot Camp, PGPM Flex 2022-24",
                 "area": "excel"
         },
         {
@@ -1463,9 +1813,24 @@ const portfolioData = {
                 "area": "mentor"
         },
         {
+                "text": "[...] The course was good and the teacher taught it well by being interactive in the class, and teacher was very helpful.",
+                "author": "Excel, PGDM 2022-24",
+                "area": "excel"
+        },
+        {
                 "text": "The course was highly valuable as it combined clear concepts with practical learning. Real-life examples, interactive discussions, and activities made it easier to understand, apply, and connect the subject with everyday situations.",
                 "author": "Production and Operations Management, PGDM 2025-27",
                 "area": "ops"
+        },
+        {
+                "text": "This course helped us to learn how to work in team and also helped us learn humility as a part of our on-ground work.",
+                "author": "Karma Yoga (team-taught), PGDM 2026-28",
+                "area": "mentor"
+        },
+        {
+                "text": "Mr. Narassima has a great insight on MS Excel and was able to deliver it in an absolutely subtle and precise manner.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
         },
         {
                 "text": "I used to think I am friendly with Excel, but sir helped me realize that Excel is a way too broad concept. His method was too good.",
@@ -1473,12 +1838,32 @@ const portfolioData = {
                 "area": "excel"
         },
         {
+                "text": "The course gave a detailed outlook of operations industry and it was very valuable.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
                 "text": "He is an amazing guide and his understanding of the subjects is incredible. He is very patient with us and is best at what he does.",
                 "author": "Production and Operations Management, PGDM 2025-27",
                 "area": "ops"
         },
         {
+                "text": "Sir was very helpful, making us more keen to learn. He was supportive at every step, and addressed everyone’s doubts. [...]",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
                 "text": "This was an informative learning experience greatly enhanced by the faculty’s practical expertise. I gained a strong understanding of various AI LLMs and learned how to utilize them more efficiently.",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
+        },
+        {
+                "text": "The sessions were precise, to the point and informative. He was explaining everything with clarity and clearing doubts simultaneously. [...]",
+                "author": "Excel, PGPM 2024-25",
+                "area": "excel"
+        },
+        {
+                "text": "The session was quite helpful and enhanced my skills.",
                 "author": "Application Building using AI, PGDM 2025-27",
                 "area": "ai"
         },
@@ -1488,7 +1873,32 @@ const portfolioData = {
                 "area": "think"
         },
         {
+                "text": "I think he was the best guide we could get. Although I would like more practice sessions, which professor himself conducts before terms.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "The faculty has a lot of patience and he helped us with all our queries.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
                 "text": "Had a great time learning operation concepts from Narassima Sir.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "I am very impressed with the teaching.",
+                "author": "Excel, PGPM 2024-25",
+                "area": "excel"
+        },
+        {
+                "text": "Course was excellent. It has been very helpful for basic knowledge of Excel and quants. The faculty was very helpful to all the students.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "It was a great subject and I learnt a lot of new things.",
                 "author": "Production and Operations Management, PGDM 2025-27",
                 "area": "ops"
         },
@@ -1498,13 +1908,43 @@ const portfolioData = {
                 "area": "excel"
         },
         {
+                "text": "Very good and relevant sessions.",
+                "author": "Art & Science of Data Storytelling (with AI), Online PGDM, 2025",
+                "area": "ai"
+        },
+        {
+                "text": "Great and informative session.",
+                "author": "Competitive Problem Solving and Abstract Thinking, PGDM 2024-26",
+                "area": "think"
+        },
+        {
                 "text": "Best professor. Always helps out each and every student clear the doubts.",
                 "author": "Operations Simulation, PGDM 2023-25",
                 "area": "sim"
         },
         {
+                "text": "Narassima sir was good at getting the concept across to us. He was prompt in clearing doubts.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "The explanation was rightly paced.",
+                "author": "Application Building using AI, PGDM 2025-27",
+                "area": "ai"
+        },
+        {
                 "text": "Makes the class lively, and doesn’t make the passing of time visible.",
                 "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "Highly supportive faculty.",
+                "author": "Enterprise Resource Planning, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "[...] The class was interactive and effective. The faculty captured all the concepts.",
+                "author": "Excel Boot Camp, PGPM Flex 2022-24",
                 "area": "excel"
         },
         {
@@ -1513,8 +1953,28 @@ const portfolioData = {
                 "area": "ai"
         },
         {
+                "text": "The instructor helped clear doubts in class instantly. Good pace of teaching.",
+                "author": "Excel, PGPM 2024-25",
+                "area": "excel"
+        },
+        {
+                "text": "Getting on the ground and meeting people, talking to them gave a wider viewpoint.",
+                "author": "Karma Yoga (team-taught), PGPM 2025-26",
+                "area": "mentor"
+        },
+        {
                 "text": "Professor goes out of his way to ensure students get to really learn from the subject.",
                 "author": "Operations Simulation, PGDM 2024-26",
+                "area": "sim"
+        },
+        {
+                "text": "Good sessions, very helpful faculty.",
+                "author": "Optimization Business Model, PGDM 2024-26",
+                "area": "sim"
+        },
+        {
+                "text": "This course was much needed. Both the faculty and junior faculty helped us a lot.",
+                "author": "Optimization Models (as junior faculty), PGPM 2023-24",
                 "area": "sim"
         },
         {
@@ -1523,27 +1983,78 @@ const portfolioData = {
                 "area": "excel"
         },
         {
+                "text": "The real-life examples shared, that made it easy to relate.",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "Nice interesting sessions, but were too short to cover everything. Kindly provide us with more such sessions.",
+                "author": "Python, PGDM 2022-24",
+                "area": "excel"
+        },
+        {
                 "text": "It was quite comprehensive with many case studies which presented real business scenarios. It helped us think beyond theory.",
                 "author": "Production and Operations Management, PGDM 2025-27",
                 "area": "ops"
+        },
+        {
+                "text": "[...] Algebra helps to understand lots of applications. It teaches to use numbers effectively.",
+                "author": "Quants - Linear Algebra, PGDM 2022-24",
+                "area": "excel"
+        },
+        {
+                "text": "How to present yourself calm and confident.",
+                "author": "Student Mentoring Programme, PGPM 2024-25",
+                "area": "mentor"
+        },
+        {
+                "text": "Good coverage of Excel. Very streamlined. Very well executed and completed in a timely manner.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
+        },
+        {
+                "text": "The session was very good, but it would have been better if it was longer, as it was just a half-day session.",
+                "author": "Art & Science of Data Storytelling (with AI), Online PGDM, 2025",
+                "area": "ai"
+        },
+        {
+                "text": "It was an insightful session!",
+                "author": "Competitive Problem Solving and Abstract Thinking, PGDM 2024-26",
+                "area": "think"
+        },
+        {
+                "text": "The session was very good; the pacing and delivery, everything. It was like a revision of the basic concepts of Excel for people who already have worked with Excel.",
+                "author": "Excel, PGPM 2024-25",
+                "area": "excel"
+        },
+        {
+                "text": "Grateful for his guidance!",
+                "author": "Production and Operations Management, PGDM 2025-27",
+                "area": "ops"
+        },
+        {
+                "text": "Nice way of teaching and really enjoyed participating in it.",
+                "author": "Quants in Excel, PGDM 2023-25",
+                "area": "excel"
         }
 ],
-    learning: {"topics": 106, "courses": [
-        {"id": "pom", "name": "Production & Operations Management", "blurb": "Capacity, queues, projects, forecasts and stock: the everyday numbers behind every good or service.", "topics": 14},
-        {"id": "optimisation", "name": "Optimisation Techniques & Business Models", "blurb": "Turn a business choice into limits and a goal, then find the best answer and see why it is best.", "topics": 8},
-        {"id": "simulation", "name": "Operations Simulation", "blurb": "Test a network, a stock rule or a crisis on the computer before you pay for it in real life.", "topics": 7},
+    learning: {"topics": 202, "courses": [
+        {"id": "pom", "name": "Production & Operations Management", "blurb": "Capacity, queues, projects, forecasts and stock: the everyday numbers behind every good or service.", "topics": 24},
+        {"id": "optimisation", "name": "Optimisation Techniques & Business Models", "blurb": "Turn a business choice into limits and a goal, then find the best answer and see why it is best.", "topics": 16},
+        {"id": "simulation", "name": "Operations Simulation", "blurb": "Test a network, a stock rule or a crisis on the computer before you pay for it in real life.", "topics": 14},
         {"id": "process-simulation", "name": "Business Process Simulation", "blurb": "Move from fixed numbers to uncertainty, and find the bottleneck before customers do.", "topics": 8},
-        {"id": "excellence", "name": "Business Excellence for Competitive Advantage", "blurb": "Find the loss, find the cause, fix the flow, and keep the gain.", "topics": 15},
-        {"id": "logistics", "name": "Logistics & Distribution Management", "blurb": "Where to keep stock, how to move it, and what service really costs.", "topics": 14},
-        {"id": "supplychain", "name": "Supply Chain & Logistics Management", "blurb": "Design, buy, plan and protect the chain from supplier to customer.", "topics": 12},
-        {"id": "erp", "name": "Enterprise Resource Planning", "blurb": "Follow one order through sales, stores, buying, the shop floor and the accounts.", "topics": 10},
-        {"id": "ai", "name": "AI for Business", "blurb": "How models learn, how they fail, and how to judge them before you trust them.", "topics": 10},
-        {"id": "apps", "name": "Application Building using AI", "blurb": "Plan, brief, check and run small tools and agents that solve a real problem.", "topics": 7},
-        {"id": "sustain", "name": "Sustainable Operations & Supply Chain Practices", "blurb": "Measure the carbon and the waste, then find the changes that pay.", "topics": 11},
-        {"id": "story", "name": "Art & Science of Data Storytelling (with AI)", "blurb": "Pick the right picture, remove the noise, and say what it means.", "topics": 6},
-        {"id": "techcon", "name": "Technology Consulting", "blurb": "Decide what to buy, what to rent, when it pays, and whether people will use it.", "topics": 8},
-        {"id": "ups", "name": "Unstructured Problem Solving & Management Consulting", "blurb": "Turn a vague problem into parts you can test, fix and explain.", "topics": 8},
-        {"id": "cps", "name": "Competitive Problem Solving and Abstract Thinking", "blurb": "Estimate, update, and think one move ahead of the obvious answer.", "topics": 7}
+        {"id": "excellence", "name": "Business Excellence for Competitive Advantage", "blurb": "Find the loss, find the cause, fix the flow, and keep the gain.", "topics": 22},
+        {"id": "logistics", "name": "Logistics & Distribution Management", "blurb": "Where to keep stock, how to move it, and what service really costs.", "topics": 23},
+        {"id": "supplychain", "name": "Supply Chain & Logistics Management", "blurb": "Design, buy, plan and protect the chain from supplier to customer.", "topics": 15},
+        {"id": "erp", "name": "Enterprise Resource Planning", "blurb": "Follow one order through sales, stores, buying, the shop floor and the accounts.", "topics": 16},
+        {"id": "ai", "name": "AI for Business", "blurb": "How models learn, how they fail, and how to judge them before you trust them.", "topics": 18},
+        {"id": "apps", "name": "Application Building using AI", "blurb": "Plan, brief, check and run small tools and agents that solve a real problem.", "topics": 12},
+        {"id": "sustain", "name": "Sustainable Operations & Supply Chain Practices", "blurb": "Measure the carbon and the waste, then find the changes that pay.", "topics": 16},
+        {"id": "story", "name": "Art & Science of Data Storytelling (with AI)", "blurb": "Pick the right picture, remove the noise, and say what it means.", "topics": 12},
+        {"id": "techcon", "name": "Technology Consulting", "blurb": "Decide what to buy, what to rent, when it pays, and whether people will use it.", "topics": 12},
+        {"id": "ups", "name": "Unstructured Problem Solving & Management Consulting", "blurb": "Turn a vague problem into parts you can test, fix and explain.", "topics": 12},
+        {"id": "cps", "name": "Competitive Problem Solving and Abstract Thinking", "blurb": "Estimate, update, and think one move ahead of the obvious answer.", "topics": 11},
+        {"id": "basics", "name": "Excel, Python and Number Foundations", "blurb": "Lookups, pivots, loops, matrices and first statistics: the tools the other courses build on.", "topics": 10}
 ]},
     experience: [
         {
